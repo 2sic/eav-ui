@@ -21,8 +21,8 @@ const webApiRename = 'admin/field/Rename';
 const webApiDelete = 'admin/field/Delete';
 const webApiAdd = 'admin/field/Add';
 export const dataSourceContentTypeDetails = 'System.ContentTypeDetails';
-export const dataSourceInputTypes = 'System.InputTypes';
-export const dataSourceSharedFields = 'System.SharedFields';
+const dataSourceInputTypes = 'System.InputTypes';
+const dataSourceSharedFields = 'System.SharedFields';
 
 // @2rb - no export if not reused
 // @2rb - no "option" suffix
@@ -153,7 +153,7 @@ export class ContentTypesFieldsService extends HttpServiceBaseSignal {
     });
 
     return toObservable(resource.value, { injector: this.injector }).pipe(
-      filter(v => v != null),
+      filter(v => v !== null && v !== undefined),
       map(streams => streams.Fields ?? []),
       first(),
     );
@@ -175,7 +175,8 @@ export class ContentTypesFieldsService extends HttpServiceBaseSignal {
     return computed(() => {
       const fields = fieldsResource()?.Fields ?? [];
       for (const fld of fields) {
-        if (!fld.Metadata) continue;
+        if (!fld.Metadata)
+          continue;
         const md = fld.Metadata;
         const allMd = md.All;
         const typeMd = md[fld.Type];
@@ -187,39 +188,31 @@ export class ContentTypesFieldsService extends HttpServiceBaseSignal {
   }
   /** Get all possible sharable fields for a new sharing */
   getShareableFieldsPromise(): Promise<Field[]> {
-    return this.#getShareInfoPromise('Default');
+    return this.getShareable('Default');
   }
 
   /**
    * Get sharable fields which are possible for this attribute.
    * Reason is that eg. a bool-attribute can only receive metadata from a bool attribute, etc.
+   * @param stream the type of shareable stream/fields to retrieve:
+   * 'Default' (for options to share from),
+   * 'Ancestors' (for the ancestor of the current field),
+   * or 'Descendants' (for the descendants of the current field)
    * @param attributeId the existing attributeId which will receive the new metadata
    */
-  getShareableFieldsFor(attributeId: number) {
-    return this.#getShareInfoPromise('Default', attributeId);
-  }
-
-  getAncestors(attributeId: number) {
-    return this.#getShareInfoPromise('Ancestors', attributeId);
-  }
-
-  getDescendants(attributeId: number) {
-    return this.#getShareInfoPromise('Descendants', attributeId);
-  }
-
-  #getShareInfoPromise(stream: 'Default' | 'Ancestors' | 'Descendants', attributeId?: number): Promise<Field[]> {
+  getShareable(stream: 'Default' | 'Ancestors' | 'Descendants', attributeId?: number): Promise<Field[]> {
     const resource = this.#sysData.getMany<Record<typeof stream, Field[]>>({
       source: dataSourceSharedFields,
       params: {
         AppId: this.appId,
-        ...(attributeId == null ? {} : { AttributeId: attributeId }),
+        ...(attributeId === null || attributeId === undefined ? {} : { AttributeId: attributeId }),
       },
       streams: stream,
       noCamel: true,
     });
 
     return firstValueFrom(toObservable(resource.value, { injector: this.injector }).pipe(
-      filter(value => value != null),
+      filter(value => value !== null && value !== undefined),
       map(value => value[stream] ?? []),
       first(),
     ));
