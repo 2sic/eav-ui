@@ -410,22 +410,36 @@ export class ContentItemsComponent implements OnInit {
         cellRenderer: (p: { data: ContentItem, }) => AgGridHelper.cellLink(this.#urlToOpenEditView(p.data), p.data._Title),
       },
       {
-        headerName: 'Stats',
-        headerTooltip: 'Used by others / uses others',
+        headerName: '🎯',
+        headerTooltip: 'Used by',
         field: '_Used',
         width: 70,
         headerClass: 'dense',
         cellClass: 'highlight', // 'no-outline',
         sortable: true,
-        filter: 'agTextColumnFilter',
-
-        valueGetter: (p) =>
-          `${p.data._Used} / ${p.data._Uses}`,
+        filter: 'agNumberColumnFilter',
 
         cellRenderer: (p: { data: ContentItem }) => {
           const item = p.data;
           return AgGridHelper.cellLink(
-            this.#urlToRelationships(item), `${item._Used} / ${item._Uses} 🔍`
+            this.#urlToRelationships(item), `${item._Used} 🔍`
+          );
+        },
+      },
+      {
+        headerName: '🏹',
+        headerTooltip: 'Uses',
+        field: '_Uses',
+        width: 70,
+        headerClass: 'dense',
+        cellClass: 'highlight', // 'no-outline',
+        sortable: true,
+        filter: 'agNumberColumnFilter',
+
+        cellRenderer: (p: { data: ContentItem }) => {
+          const item = p.data;
+          return AgGridHelper.cellLink(
+            this.#urlToRelationships(item), `${item._Uses} 🔍`
           );
         },
       },
@@ -456,7 +470,7 @@ export class ContentItemsComponent implements OnInit {
       },
     ];
     if (basics) {
-      columnDefs.splice(3, 1); // Relationship statistics are not retrieved in Basics mode.
+      columnDefs.splice(3, 2); // Relationship statistics are not retrieved in Basics mode.
       columnDefs.splice(1, 0, {
         ...ColumnDefinitions.TextWidePrimary,
         headerName: 'Guid',
