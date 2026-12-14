@@ -9,7 +9,8 @@ export interface Extension {
 export interface ReleaseNote {
   version: string;
   isBreaking: boolean;
-  notes: string;
+  releaseNotes: string;
+  notes?: string;
 }
 
 export interface ExtensionConfiguration {
