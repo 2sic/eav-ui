@@ -56,11 +56,16 @@ interface PickerSourceEntityAndQuery extends PickerSourceCommonWithLabel {
   MoreFields: string;
 
   Value: string;
+
+  /**
+   * Additional url query parameters - typically for OData
+   * Was only on PickerSourceQuery till v23, now also on PickerSourceEntity
+   */
+  QueryParameters: string;
 }
 
 export interface PickerSourceQuery extends PickerSourceEntityAndQuery {
   Query: string;
-  QueryParameters: string;
   StreamName: string;
   Label: string;
 }
@@ -101,4 +106,7 @@ export interface UiPickerSourcesAll extends
  * We want to have a clear type for field Settings which have more properties,
  * but we don't want the entire code base to assume that all these properties are present.
  */
-export interface FieldSettingsWithPickerSource extends FieldSettings, Omit<UiPickerSourcesAll, 'CreateTypes' | 'Label' | 'MoreFields' | 'Query' | 'StreamName' | 'Value'> { }
+export interface FieldSettingsWithPickerSource extends
+  FieldSettings,
+  Omit<UiPickerSourcesAll, 'CreateTypes' | 'Label' | 'MoreFields' | 'Query' | 'StreamName' | 'Value'>
+  { }
