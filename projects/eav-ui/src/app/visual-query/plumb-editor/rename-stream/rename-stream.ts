@@ -106,7 +106,8 @@ export class RenameStreamComponent extends BaseComponent implements OnInit {
         this.labelOptions = Object.values(this.visualQueryService.queryResult.Sources)
           .find(source => source.Guid === this.dialogData.pipelineDataSourceGuid).Out
           .filter(out => out.Scope === scope)
-          .map(out => out.Name);
+          .map(out => out.Name)
+          .sort((a, b) => a.toLocaleLowerCase().localeCompare(b.toLocaleLowerCase()));
 
         if (!this.labelOptions.includes(this.controls.label.value) && this.controls.label.value != null)
           this.controls.label.patchValue(null);
