@@ -410,45 +410,50 @@ export class AppConfiguration implements OnInit {
     event.stopPropagation();
 
     // Check server if the content-type exists
-    this.#contentTypesSvc.retrieveContentTypesPromise(eavConstants.scopes.configuration.value).then(contentTypes => {
-      const contentTypeExists = contentTypes.some(ct => ct.Name === typeName);
-      if (contentTypeExists) {
-        // Open Edit dialog
-        const url = (this.#urlTo(
-          `edit/${convertFormToUrl({
-            items: [ItemIdHelper.newFromType(typeName)],
-          })}`
-        ));
-        if (url) {
-          window.open(url, "_self");
-          return;
+    this.#contentTypesSvc
+      .retrieveContentTypesPromise(eavConstants.scopes.configuration.value)
+      .then(contentTypes => {
+        const contentTypeExists = contentTypes.some(ct => ct.Name === typeName);
+        if (contentTypeExists) {
+          // Open Edit dialog
+          const url = (this.#urlTo(
+            `edit/${convertFormToUrl({
+              items: [ItemIdHelper.newFromType(typeName)],
+            })}`
+          ));
+          if (url) {
+            window.open(url, "_self");
+            return;
+          }
+          else
+            return;
+        } else {
+          const newContentType = {
+            // StaticName: '',
+            // NameId: '',
+            Name: typeName,
+            // Description: '',
+            Scope: eavConstants.scopes.configuration.value,
+            // ChangeStaticName: false,
+            ChangeNameId: false,
+            // NewStaticName: '',
+            NewNameId: '',
+          } as ContentTypeEdit;
+
+          this.#contentTypesSvc
+            .save(newContentType)
+            .subscribe(success => {
+              if (!success)
+                return;
+              // trigger refresh
+              this.refresh.update(v => ++v);
+
+              // Inform user
+              alert('Created a new Content Type. Please try again 👍🏼.');
+            });
+          return false;
         }
-        else
-          return;
-      } else {
-        const newContentType = {
-          StaticName: '',
-          // NameId: '',
-          Name: typeName,
-          Description: '',
-          Scope: eavConstants.scopes.configuration.value,
-          // ChangeStaticName: false,
-          ChangeNameId: false,
-          // NewStaticName: '',
-          NewNameId: '',
-        } as ContentTypeEdit;
-
-        this.#contentTypesSvc.save(newContentType).subscribe(success => {
-          if (!success) return;
-          // trigger refresh
-          this.refresh.update(v => ++v);
-
-          // Inform user
-          alert('Created a new Content Type. Please try again 👍🏼.');
-        });
-        return false;
-      }
-    });
+      });
   }
 
   // 2025-01-21 2dm had to restore this functionality, keep this code till 2025-Q2 just in case

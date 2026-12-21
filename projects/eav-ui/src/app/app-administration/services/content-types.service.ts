@@ -29,8 +29,7 @@ interface ScopeData {
 }
 
 interface ContentTypeDataSourceItem extends Partial<ContentType> {
-  AttributesCount?: number;
-  RepositoryType?: string;
+  // RepositoryType?: string;
   Title?: string;
 }
 
@@ -60,7 +59,7 @@ export class ContentTypesService extends HttpServiceBase {
       noCamel: true,
     });
     return toObservable(sig, { injector: this.injector }).pipe(
-      filter(v => v != null),
+      filter(v => !!v),
       first()
     );
   }
@@ -103,13 +102,13 @@ export class ContentTypesService extends HttpServiceBase {
   }
 
   #mapContentType(item: ContentTypeDataSourceItem): ContentType {
-    const nameId = item.NameId ?? item.StaticName ?? '';
+    const nameId = item.NameId ?? '';
     const name = item.Name ?? item.Title ?? nameId;
 
     return {
       ...item,
-      Description: item.Description ?? '',
-      Fields: item.Fields ?? item.AttributesCount ?? 0,
+      // Description: item.Description ?? '',
+      Fields: item.Fields ?? 0,
       Id: item.Id ?? 0,
       Items: item.Items ?? 0,
       Label: item.Label ?? item.Title ?? name,
@@ -118,10 +117,11 @@ export class ContentTypesService extends HttpServiceBase {
       Permissions: item.Permissions ?? { Count: 0 },
       Scope: item.Scope ?? '',
       SharedDefId: item.SharedDefId ?? 0,
-      StaticName: item.StaticName ?? nameId,
+      // StaticName: nameId,
       NameId: nameId,
+      // If we don't have an EditInfo, assume readonly; I don't think this case ever happens as of v23
       EditInfo: item.EditInfo ?? {
-        ReadOnly: item.RepositoryType != null && item.RepositoryType !== 'Sql',
+        ReadOnly: true,
       },
       TitleField: item.TitleField ?? '',
     };

@@ -100,10 +100,11 @@ export class EditContentTypeComponent implements OnInit, AfterViewInit {
   protected formValid = signal(false);
   protected canSave = computed(() => this.formValid() && !this.loading());
   protected contentType = signalObj<ContentTypeEdit>('contentType', {
-    StaticName: '',
+    // StaticName: '',
+    NameId: '',
     // TODO: @2pp - use NameId: '', instead of StaticName
     Name: '',
-    Description: '',
+    // Description: '',
     Scope: this.#scope,
     ChangeNameId: false,
     NewNameId: '',

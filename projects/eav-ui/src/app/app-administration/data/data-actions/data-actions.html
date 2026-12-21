@@ -1,5 +1,5 @@
 <div class="actions-component">
-  @if (!data.EditInfo.DisableEdit || data.Properties) {
+  @if (!data.EditInfo.DisableEdit) {
     <a
       [href]="params.urlTo('createUpdateMetaData', data)"
       class="eav-grid-action-button default-link highlight"
