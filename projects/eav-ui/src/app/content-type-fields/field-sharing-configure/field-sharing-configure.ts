@@ -23,7 +23,7 @@ import { SharingOrInheriting } from './field-sharing-configure.enums';
 const logSpecs = {
   all: true,
   constructor: true,
-}
+};
 
 const noInheritGuid = '00000000-0000-0000-0000-000000000000';
 
@@ -57,15 +57,15 @@ export class ShareOrInheritDialogComponent {
     public features: FeaturesService,
     protected dialog: MatDialogRef<ShareOrInheritDialogComponent>,
   ) {
-    const l = this.log.fnIf('constructor', { dialogData });
+    this.log.fnIf('constructor', { dialogData });
 
     const sysS = dialogData.SysSettings;
     if (sysS) {
       if (sysS.Share)
-        this.#contentTypesFieldsSvc.getDescendants(dialogData.Id)
+        this.#contentTypesFieldsSvc.getShareable('Descendants', dialogData.Id)
           .then(fields => this.details.set(fields));
       else if (sysS.InheritMetadataOf)
-        this.#contentTypesFieldsSvc.getAncestors(dialogData.Id)
+        this.#contentTypesFieldsSvc.getShareable('Ancestors', dialogData.Id)
           .then(fields => this.details.set(fields));
     }
   }
@@ -127,7 +127,7 @@ export class ShareOrInheritDialogComponent {
     this.state = SharingOrInheriting.Inheriting;
 
     // Load possible fields which match the current field type
-    this.#contentTypesFieldsSvc.getShareableFieldsFor(this.dialogData.AttributeId)
+    this.#contentTypesFieldsSvc.getShareable('Default', this.dialogData.AttributeId)
       .then(fields => this.shareableFields.set(fields));
   }
 
@@ -136,10 +136,10 @@ export class ShareOrInheritDialogComponent {
   }
 
   save() {
-    if (this.state == SharingOrInheriting.Sharing) {
+    if (this.state === SharingOrInheriting.Sharing) {
       this.#contentTypesFieldsSvc.share(this.dialogData.Id)
         .subscribe(() => this.dialog.close());
-    } else if (this.state == SharingOrInheriting.Inheriting) {
+    } else if (this.state === SharingOrInheriting.Inheriting) {
       this.#contentTypesFieldsSvc.inherit(this.dialogData.Id, this.guid)
         .subscribe(() => this.dialog.close());
     }

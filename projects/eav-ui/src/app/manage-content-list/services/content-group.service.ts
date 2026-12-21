@@ -37,7 +37,10 @@ export class ContentGroupService extends HttpServiceBaseSignal {
   removeItem(contentGroup: ParentReference, index: number) {
     // note: the server checks if the part == 'content' and will automatically treat it as a pair with presentation
     return this.http.delete<null>(this.apiUrl(removeItem), {
-      params: this.#getParams(contentGroup, true, index)
+      params: {
+        ...this.#getParams(contentGroup, false, index),
+        fields: contentGroup.part
+      }
     });
   }
 

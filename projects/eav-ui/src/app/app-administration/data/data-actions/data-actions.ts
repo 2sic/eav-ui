@@ -9,9 +9,16 @@ import { guidRegex } from '../../../shared/constants/guid.constants';
 import { TippyDirective } from '../../../shared/directives/tippy.directive';
 import { ContentType } from '../../models/content-type.model';
 
-const doVerbs = ['typeExport', 'deleteContentType'] as const;
+type doVerbs = 'typeExport' | 'deleteContentType';
 
-const urlToVerbs = ['createUpdateMetaData', 'openPermissions', 'editContentType', 'openMetadata', 'openRestApi', 'dataExport', 'dataImport'] as const;
+type urlToVerbs =
+  | 'createUpdateMetaData'
+  | 'openPermissions'
+  | 'editContentType'
+  | 'openMetadata'
+  | 'openRestApi'
+  | 'dataExport'
+  | 'dataImport';
 
 @Component({
   selector: 'app-data-actions',
@@ -26,11 +33,12 @@ const urlToVerbs = ['createUpdateMetaData', 'openPermissions', 'editContentType'
 })
 export class DataActionsComponent extends AgGridActionsBaseComponent<
   ContentType,
-  typeof doVerbs[number],
-  // Specify which other params/methods are expected to be provided by the parent component, in addition to the do method from AgGridActionsParams
+  doVerbs,
+  // Specify which other params/methods are expected to be provided by the parent component,
+  // in addition to the do method from AgGridActionsParams
   {
     enablePermissionsGetter(): boolean;
-  } & AgGridActionsDoAndUrlTo<typeof doVerbs[number], typeof urlToVerbs[number], ContentType>
+  } & AgGridActionsDoAndUrlTo<doVerbs, urlToVerbs, ContentType>
 > {
   
   /** Simple getter for enablePermissions */

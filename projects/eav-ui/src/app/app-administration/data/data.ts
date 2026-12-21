@@ -251,7 +251,7 @@ export class DataComponent extends BaseComponent implements OnInit, OnDestroy {
       columnDefs: [
         {
           ...ColumnDefinitions.IdWithDefaultRenderer,
-          cellRendererParams: ColumnDefinitions.idFieldParamsTooltipGetter<ContentType>('StaticName'),
+          cellRendererParams: ColumnDefinitions.idFieldParamsTooltipGetter<ContentType>('NameId'),
         },
         {
           ...ColumnDefinitions.TextWidePrimary,
@@ -315,7 +315,8 @@ export class DataComponent extends BaseComponent implements OnInit, OnDestroy {
                 case 'createUpdateMetaData': return this.#urlTo(`edit/${this.#routeCreateOrEditMetadata(ct)}`);
                 case 'openPermissions': return this.#urlTo(GoToPermissions.getUrlContentType(ct.NameId));
                 case 'editContentType': return this.#urlTo(ct.EditInfo.ReadOnly ? '' : `${ct.NameId}/edit`);
-                case 'openMetadata': return this.#urlTo(GoToMetadata.getUrlContentType(ct.NameId, `Metadata for Content Type: ${ct.Name} (${ct.Id})`));
+                case 'openMetadata':
+                  return this.#urlTo(GoToMetadata.getUrlContentType(ct.NameId, `Metadata for Content Type: ${ct.Name} (${ct.Id})`));
                 case 'openRestApi': return this.#urlTo(GoToDevRest.getUrlData(ct));
                 case 'dataExport': return this.#urlTo(`export/${ct.NameId}`);
                 case 'dataImport': return this.#urlTo(`${ct.NameId}/import`);
@@ -358,14 +359,14 @@ export class DataComponent extends BaseComponent implements OnInit, OnDestroy {
   }
 
   #routeCreateOrEditMetadata(contentType: ContentType): string {
+    console.log('2dm', contentType.Properties, contentType);
     const form: EditForm = {
       items: [
-        !contentType.Properties
+        !contentType.Properties?.Id
           ? {
             ...ItemIdHelper.newMetadata(contentType.NameId, eavConstants.contentTypes.contentType, eavConstants.metadata.contentType),
             Prefill: {
               Label: contentType.Name,
-              Description: contentType.Description
             },
           }
           : ItemIdHelper.editId(contentType.Properties.Id),

@@ -31,8 +31,8 @@
             <span>Columns: {{ columnsLabel() }}</span>
           </mat-select-trigger>
           <mat-option [value]="allColumnsValue">All</mat-option>
-          @for (column of optionalColumns(); track column.StaticName) {
-            <mat-option [value]="column.StaticName">{{ column.StaticName }}</mat-option>
+          @for (field of optionalColumns(); track field.StaticName) {
+            <mat-option [value]="field.StaticName">{{ field.StaticName }}</mat-option>
           }
         </mat-select>
       </mat-form-field>
@@ -41,9 +41,10 @@
     <!-- Info Content -->
     <div class="eav-dialog-content" eav-dialog-content>
       @if (loadError()) {
-      <p role="alert">Could not load items. Change the retrieval options to try again.</p>
-      } @if (contentType()?.Properties?.ListInstructions; as listInstructions) {
-      <div [innerHTML]="listInstructions | safeHtml"></div>
+        <p role="alert">Could not load items. Change the retrieval options to try again.</p>
+      }
+      @if (contentType()?.Properties?.ListInstructions; as listInstructions) {
+        <div [innerHTML]="listInstructions | safeHtml"></div>
       }
     </div>
     <ag-grid-angular

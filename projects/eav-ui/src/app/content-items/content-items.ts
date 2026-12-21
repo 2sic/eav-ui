@@ -51,7 +51,7 @@ import { CreateMetadataDialogComponent } from './create-metadata-dialog/create-m
 import { MetadataInfo } from './create-metadata-dialog/create-metadata-dialog.models';
 import { AgGridFilterModel } from './models/ag-grid-filter.model';
 import { ContentItem } from './models/content-item.model';
-import { ContentItemsColumns, ContentItemsRange, ContentItemsRetrieval, contentItemsRangeOptions } from './models/content-items-retrieval.model';
+import { ContentItemsColumns, ContentItemsRange, contentItemsRangeOptions, ContentItemsRetrieval } from './models/content-items-retrieval.model';
 import { ExtendedColDef } from './models/extended-col-def.model';
 import { PubMetaFilterComponent } from './pub-meta-filter/pub-meta-filter';
 import { PubMeta } from './pub-meta-filter/pub-meta-filter.model';
@@ -111,7 +111,7 @@ export class ContentItemsComponent implements OnInit {
         return;
       const visibleColumns = selectedColumns === 'all'
         ? columns
-        : columns.filter(column => selectedColumns.includes(column.StaticName));
+        : columns.filter(field => selectedColumns.includes(field.StaticName));
       const columnDefs = this.#buildColumnDefs(visibleColumns, selectedColumns !== 'all');
       this.setColumnDefs(columnDefs, buildFilterModel(sessionStorage.getItem(keyFilters), columnDefs));
     });
@@ -410,22 +410,36 @@ export class ContentItemsComponent implements OnInit {
         cellRenderer: (p: { data: ContentItem, }) => AgGridHelper.cellLink(this.#urlToOpenEditView(p.data), p.data._Title),
       },
       {
-        headerName: 'Stats',
-        headerTooltip: 'Used by others / uses others',
+        headerName: '🎯',
+        headerTooltip: 'Used by',
         field: '_Used',
         width: 70,
         headerClass: 'dense',
         cellClass: 'highlight', // 'no-outline',
         sortable: true,
-        filter: 'agTextColumnFilter',
-
-        valueGetter: (p) =>
-          `${p.data._Used} / ${p.data._Uses}`,
+        filter: 'agNumberColumnFilter',
 
         cellRenderer: (p: { data: ContentItem }) => {
           const item = p.data;
           return AgGridHelper.cellLink(
-            this.#urlToRelationships(item), `${item._Used} / ${item._Uses} 🔍`
+            this.#urlToRelationships(item), `${item._Used} 🔍`
+          );
+        },
+      },
+      {
+        headerName: '🏹',
+        headerTooltip: 'Uses',
+        field: '_Uses',
+        width: 70,
+        headerClass: 'dense',
+        cellClass: 'highlight', // 'no-outline',
+        sortable: true,
+        filter: 'agNumberColumnFilter',
+
+        cellRenderer: (p: { data: ContentItem }) => {
+          const item = p.data;
+          return AgGridHelper.cellLink(
+            this.#urlToRelationships(item), `${item._Uses} 🔍`
           );
         },
       },
@@ -456,7 +470,7 @@ export class ContentItemsComponent implements OnInit {
       },
     ];
     if (basics) {
-      columnDefs.splice(3, 1); // Relationship statistics are not retrieved in Basics mode.
+      columnDefs.splice(3, 2); // Relationship statistics are not retrieved in Basics mode.
       columnDefs.splice(1, 0, {
         ...ColumnDefinitions.TextWidePrimary,
         headerName: 'Guid',

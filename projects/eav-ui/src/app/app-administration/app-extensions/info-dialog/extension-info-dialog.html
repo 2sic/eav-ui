@@ -127,7 +127,7 @@
                     <tr>
                       <td>{{ release.version }}</td>
                       <td>{{ release.isBreaking ? 'Breaking' : '' }}</td>
-                      <td>{{ release.notes }}</td>
+                      <td><div [innerHTML]="getSafeHtml(release.releaseNotes || release.notes || '')"></div></td>
                     </tr>
                   }
                 </tbody>

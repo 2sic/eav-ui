@@ -1,3 +1,4 @@
+/* eslint-disable max-len */
 import { Of } from '../../../../../../core';
 import { FieldSettings } from '../../../../../../edit-types/src/FieldSettings';
 import { FieldSettingsEntity, FieldSettingsPicker, FieldSettingsPickerMerged } from '../../../../../../edit-types/src/FieldSettings-Pickers';
@@ -12,6 +13,7 @@ import { FieldSettingsTools } from '../logic/field-settings-tools';
 import { FieldSettingsUpdateTask } from '../logic/field-settings-update-task';
 import { PickerConfigs, PickerSourcesCustom, UiPickerModeIsTree } from './constants/picker-config-model.constants';
 import { DataSourceParserCsv } from './data-sources/data-source-parser-csv';
+/* eslint-enable max-len */
 
 const logSpecs = {
   all: true,
@@ -42,7 +44,8 @@ export class PickerLogicShared {
     return s;
   }
 
-  static maybeOverrideEditRestrictions(fsUntyped: FieldSettings, tools: FieldSettingsTools): { fs: FieldSettings, removeEditRestrictions: boolean } {
+  static maybeOverrideEditRestrictions(fsUntyped: FieldSettings, tools: FieldSettingsTools)
+    : { fs: FieldSettings, removeEditRestrictions: boolean } {
     const fs = fsUntyped as FieldSettings & FieldSettingsPickerMerged;
     if (!(tools.eavConfig.removeEditRestrictions && tools.debug))
       return { fs, removeEditRestrictions: false };
@@ -131,6 +134,7 @@ export class PickerLogicShared {
     if (sourceIsEntity) {
       const specsEntity = typeConfig as PickerSourceEntity;
       (fs as FieldSettingsEntity).EntityType = specsEntity.ContentTypeNames ?? '';// possible multiple types
+      fs.UrlParameters = specsEntity.QueryParameters ?? '';
     }
 
     /** Css File Data Source */
@@ -159,13 +163,14 @@ export class PickerLogicShared {
       }
     }
 
-    // If AllowMultiValue is false then EnableReselect must be false
-    fs.AllowMultiValue ? fs.EnableReselect ??= false : fs.EnableReselect = false;
-    // If AllowMultiValue is false then AllowMultiMin and AllowMultiMax must be 0 so we don't trigger the validation
+    // If AllowMultiValue is false then certain values must be set,
+    // otherwise they should only be set as fallback
     if (fs.AllowMultiValue) {
+      fs.EnableReselect ??= false;
       fs.AllowMultiMin ??= 0;
       fs.AllowMultiMax ??= 0;
     } else {
+      fs.EnableReselect = false;
       fs.AllowMultiMin = 0;
       fs.AllowMultiMax = 0;
     }

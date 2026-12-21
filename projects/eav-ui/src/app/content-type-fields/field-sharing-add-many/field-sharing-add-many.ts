@@ -134,10 +134,10 @@ export class FieldSharingAddMany extends BaseComponent implements OnInit {
             inheritField.field.ContentType.Id,
             inheritField.field.Guid,
             inheritField.newName
-          ).pipe(catchError(_ => of(null)))
+          ).pipe(catchError(() => of(null)))
         ),
         toArray(),
-      ).subscribe(_ => {
+      ).subscribe(() => {
         this.saving.set(false);
         this.snackBar.open('Saved', null, { duration: 2000 });
         this.dialog.close();
