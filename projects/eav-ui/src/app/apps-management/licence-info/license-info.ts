@@ -20,7 +20,7 @@ import { BooleanFilterComponent } from '../../shared/components/boolean-filter/b
 import { IdFieldComponent } from '../../shared/components/id-field/id-field';
 import { IdFieldParams } from '../../shared/components/id-field/id-field.models';
 import { defaultGridOptions } from '../../shared/constants/default-grid-options.constants';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { EditForm } from '../../shared/models/edit-form.model';
 import { ItemIdHelper } from '../../shared/models/item-id-helper';
 import { SxcGridModule } from '../../shared/modules/sxc-grid-module/sxc-grid.module';
@@ -56,7 +56,7 @@ import { LicensesOrderPipe } from './licenses-order.pipe';
     RouterOutlet,
     LicensesOrderPipe,
     ActiveFeaturesCountPipe,
-    TippyDirective,
+    TooltipDirective,
     FormsModule,
     MatFormFieldModule,
     MatInputModule

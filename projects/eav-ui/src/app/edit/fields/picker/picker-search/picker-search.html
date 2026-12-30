@@ -19,8 +19,9 @@
       [value]="displaySelected(selectedItem())"
       [placeholder]="getPlaceholder()"
       [disabled]="ui().disabled || !settings().enableAddExisting"
-      [tippy]="tooltip()"
-      [tippyArrow]="true"
+      [eavTooltip]="tooltip()"
+      [eavTooltipAllowHtml]="selectedItem()?.tooltipIsHtml"
+      [eavTooltipArrow]="true"
       (focus)="pickerData.source.fetchItems()"
       (blur)="markAsTouched()"
       (input)="filterSelectionList()"
@@ -75,10 +76,10 @@
         [value]="item.value"
         class="picker-option-wrapper"
         [disabled]="item.noSelect ? true : settings().enableReselect ? false : isOptionDisabled(item.value)"
-        [tippy]="item.tooltip"
-        tippyShowDelay="500"
-        [tippyAllowHtml]="true"
-        [tippyArrow]="true"
+        [eavTooltip]="item.tooltip"
+        eavTooltipShowDelay="500"
+        [eavTooltipAllowHtml]="true"
+        [eavTooltipArrow]="true"
       >
         <!-- Show Preview Label -->
         <app-picker-item-label [item]="item" [settings]="fieldState.settings()"></app-picker-item-label>
@@ -93,10 +94,10 @@
           [value]="item.value"
           class="picker-option-wrapper"
           [disabled]="treeHelper.disableOption(item, selectedItems(), settings().enableReselect)"
-          [tippy]="item.tooltip"
-          tippyShowDelay="500"
-          [tippyAllowHtml]="true"
-          [tippyArrow]="true"
+          [eavTooltip]="item.tooltip"
+          eavTooltipShowDelay="500"
+          [eavTooltipAllowHtml]="true"
+          [eavTooltipArrow]="true"
         >
           <!-- Show Preview Label -->
           <app-picker-item-label [item]="item" [settings]="fieldState.settings()"></app-picker-item-label>
@@ -112,10 +113,10 @@
           [value]="item.value"
           class="picker-option-wrapper"
           [disabled]="treeHelper.disableOption(item, selectedItems(), settings().enableReselect)"
-          [tippy]="item.tooltip"
-          tippyShowDelay="500"
-          [tippyAllowHtml]="true"
-          [tippyArrow]="true"
+          [eavTooltip]="item.tooltip"
+          eavTooltipShowDelay="500"
+          [eavTooltipAllowHtml]="true"
+          [eavTooltipArrow]="true"
         >
           <!-- Show Preview Label -->
           <app-picker-item-label [item]="item" [settings]="fieldState.settings()"></app-picker-item-label>
@@ -127,5 +128,5 @@
 
 <!-- Button to add null-item, in debug-mode only -->
 @if (debugEnabled()) {
-  <div class="null-box">debug: <span class="null-button" tippy="Add null-item" (click)="insertNull()">add null-item</span></div>
+  <div class="null-box">debug: <span class="null-button" eavTooltip="Add null-item" (click)="insertNull()">add null-item</span></div>
 }

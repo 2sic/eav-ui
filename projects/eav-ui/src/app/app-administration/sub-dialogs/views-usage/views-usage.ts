@@ -7,7 +7,7 @@ import { ActivatedRoute, RouterOutlet } from '@angular/router';
 import { transient } from '../../../../../../core';
 import { ColumnDefinitions } from '../../../shared/ag-grid/column-definitions';
 import { defaultGridOptions } from '../../../shared/constants/default-grid-options.constants';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { SxcGridModule } from '../../../shared/modules/sxc-grid-module/sxc-grid.module';
 import { ClipboardService } from '../../../shared/services/clipboard.service';
 import { ViewsService } from '../../services/views.service';
@@ -24,7 +24,7 @@ import { buildData } from './views-usage.helpers';
     MatIconModule,
     RouterOutlet,
     SxcGridModule,
-    TippyDirective,
+    TooltipDirective,
     MatDialogModule,
   ],
 })

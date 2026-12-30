@@ -5,7 +5,7 @@ import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { EavForInAdminUi } from '../../edit/shared/models/eav';
 import { AgGridCellRendererBaseComponent } from '../../shared/ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { ContentItem } from '../models/content-item.model';
 import { PubMeta } from '../pub-meta-filter/pub-meta-filter.model';
 
@@ -18,7 +18,7 @@ import { PubMeta } from '../pub-meta-filter/pub-meta-filter.model';
     MatRippleModule,
     NgClass,
     MatBadgeModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class ContentItemsStatusComponent

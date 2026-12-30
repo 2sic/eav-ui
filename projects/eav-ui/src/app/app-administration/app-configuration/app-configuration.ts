@@ -16,7 +16,7 @@ import { FeaturesService } from '../../features/features.service';
 import { GoToPermissions } from '../../permissions/go-to-permissions';
 import { SystemSettingsScopes, eavConstants } from '../../shared/constants/eav.constants';
 import { MatBadgeIconDirective } from '../../shared/directives/mat-badge-icon.directive';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { AppScopes } from '../../shared/models/dialog-context.models';
 import { ItemIdHelper } from '../../shared/models/item-id-helper';
 import { DialogInNewWindowService } from '../../shared/routing/dialog-in-new-window.service';
@@ -46,7 +46,7 @@ import { AppConfigurationCard } from './app-configuration-card/app-configuration
     AppConfigurationCard,
     FeatureInfoBoxComponent,
     RouterOutlet,
-    TippyDirective,
+    TooltipDirective,
     DocsLinkHelper,
   ]
 })

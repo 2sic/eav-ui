@@ -10,7 +10,7 @@ import { MatInputModule } from '@angular/material/input';
 import { MatMenuModule } from '@angular/material/menu';
 import { TranslateModule } from '@ngx-translate/core';
 import { AdamItem } from '../../../../../../../edit-types/src/AdamItem';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { InputTypeCatalog } from '../../../../shared/fields/input-type-catalog';
 import { SignalEquals } from '../../../../shared/signals/signal-equals';
 import { computedObj } from '../../../../shared/signals/signal.utilities';
@@ -39,7 +39,7 @@ import { HyperlinkDefaultSettingsHelper } from './hyperlink-default-settings-hel
         MatInputModule,
         PasteClipboardImageDirective,
         TranslateModule,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 @FieldMetadata({

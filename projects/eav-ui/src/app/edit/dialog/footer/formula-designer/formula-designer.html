@@ -52,12 +52,12 @@
           [disabled]="state().entityGuid == null || state().fieldName == null">
       }
     </mat-form-field>
-    <button mat-icon-button tippy="FreeText Target" class="eav-formula-button"
+    <button mat-icon-button eavTooltip="FreeText Target" class="eav-formula-button"
       [disabled]="state().entityGuid == null || state().fieldName == null" (click)="toggleFreeText()">
       <mat-icon>text_fields</mat-icon>
     </button>
     <div class="spacer"></div>
-    <a mat-icon-button tippy="Help" class="eav-formula-button" href="https://go.2sxc.org/formulas" target="_blank">
+    <a mat-icon-button eavTooltip="Help" class="eav-formula-button" href="https://go.2sxc.org/formulas" target="_blank">
       <mat-icon>help</mat-icon>
     </a>
   </div>
@@ -119,10 +119,10 @@
       }
     </div>
     <div class="formula-actions-box">
-      <button mat-icon-button tippy="Edit" (click)="toggleEdit()">
+      <button mat-icon-button eavTooltip="Edit" (click)="toggleEdit()">
         <mat-icon>edit</mat-icon>
       </button>
-      <button mat-icon-button tippy="Menu" [matMenuTriggerFor]="menu">
+      <button mat-icon-button eavTooltip="Menu" [matMenuTriggerFor]="menu">
         <mat-icon>more_vert</mat-icon>
       </button>
       <mat-menu #menu="matMenu">
@@ -138,13 +138,13 @@
       </mat-menu>
       @if (allowSaveFormula)
       {
-        <button mat-icon-button tippy="Save"
-          [tippyDisabled]="!state().editMode || !currentFormula()?.sourceCode"
+        <button mat-icon-button eavTooltip="Save"
+          [eavTooltipDisabled]="!state().editMode || !currentFormula()?.sourceCode"
           [disabled]="!state().editMode || !currentFormula()?.sourceCode || saving()" (click)="save()">
           <mat-icon>save</mat-icon>
         </button>
       }
-      <button mat-icon-button tippy="Run"
+      <button mat-icon-button eavTooltip="Run"
         [disabled]="!state().editMode || !currentFormula()?.sourceCode" (click)="run()">
         <mat-icon>play_arrow</mat-icon>
       </button>

@@ -5,7 +5,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { Router } from '@angular/router';
 import { Feature } from '../../../features/models';
 import { AgGridCellRendererBaseComponent } from '../../../shared/ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { FeatureConfigEdit } from '../feature-config-edit';
 
 
@@ -18,7 +18,7 @@ type FeaturesListRow = Feature & {
   selector: 'app-features-list-settings',
   templateUrl: './features-list-enabled.html',
   styleUrls: ['./features-list-enabled.scss'],
-  imports: [MatIconModule, MatBadgeModule, MatRippleModule, TippyDirective]
+  imports: [MatIconModule, MatBadgeModule, MatRippleModule, TooltipDirective]
 })
 export class FeaturesListEnabledComponent
   extends AgGridCellRendererBaseComponent<FeaturesListRow, boolean, FeaturesListEnabledParams> {

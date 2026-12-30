@@ -1,10 +1,10 @@
 <div class="icon-container">
-  <div class="eav-grid-action-button icon" [tippy]="label">
+  <div class="eav-grid-action-button icon" [eavTooltip]="label">
     <mat-icon>{{ icon }}</mat-icon>
   </div>
 
   @if (isShared) {
-    <div class="eav-grid-action-button icon" tippy="View is shared">
+    <div class="eav-grid-action-button icon" eavTooltip="View is shared">
       <mat-icon>share</mat-icon>
     </div>
   }

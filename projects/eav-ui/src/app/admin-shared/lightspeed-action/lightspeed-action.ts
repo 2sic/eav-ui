@@ -5,7 +5,7 @@ import { LightSpeedInfo } from '../../apps-management/models/LightSpeedInfo';
 import { FeatureNames } from '../../features/feature-names';
 import { FeaturesService } from '../../features/features.service';
 import { MatBadgeIconDirective } from '../../shared/directives/mat-badge-icon.directive';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 
 /**
  * LightSpeedActionsComponent
@@ -17,7 +17,7 @@ import { TippyDirective } from '../../shared/directives/tippy.directive';
   selector: 'app-lightspeed-action',
   templateUrl: './lightspeed-action.html',
   imports: [
-    TippyDirective,
+    TooltipDirective,
     MatIconModule,
     MatBadgeIconDirective,
     MatRippleModule,

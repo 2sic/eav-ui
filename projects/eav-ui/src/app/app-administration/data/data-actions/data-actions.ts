@@ -6,7 +6,7 @@ import { MatMenuModule } from '@angular/material/menu';
 import { AgGridActionsBaseComponent } from '../../../shared/ag-grid/ag-grid-actions-base';
 import { AgGridActionsDoAndUrlTo } from '../../../shared/ag-grid/ag-grid-actions-signatures';
 import { guidRegex } from '../../../shared/constants/guid.constants';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { ContentType } from '../../models/content-type.model';
 
 type doVerbs = 'typeExport' | 'deleteContentType';
@@ -28,7 +28,7 @@ type urlToVerbs =
     MatIconModule,
     MatBadgeModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class DataActionsComponent extends AgGridActionsBaseComponent<

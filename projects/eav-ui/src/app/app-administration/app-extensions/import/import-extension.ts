@@ -22,7 +22,7 @@ import { FileUploadResult, ImportModeValues, UploadTypes } from '../../../shared
 import { MessagesFrom2sxc } from '../../../shared/components/file-upload-dialog/messages-from-2sxc';
 import { DialogHeaderComponent } from "../../../shared/dialog-header/dialog-header";
 import { DragAndDropDirective } from '../../../shared/directives/drag-and-drop.directive';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { InstallSettings, InstalledApp, SpecsForInstaller } from '../../../shared/models/installer-models';
 import { Context } from '../../../shared/services/context';
 import { AppInstallSettingsService } from '../../../shared/services/getting-started.service';
@@ -53,7 +53,7 @@ export interface FileUploadDialogData {
     FormsModule,
     DragAndDropDirective,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
     MatSlideToggleModule,
     MatExpansionModule,
     DialogHeaderComponent

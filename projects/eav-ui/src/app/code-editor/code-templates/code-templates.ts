@@ -4,7 +4,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { ClickStopPropagationDirective } from '../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { ArrayHelpers } from '../../shared/helpers/array.helpers';
 import { ViewKey } from '../code-editor.models';
 import { FileAsset } from '../models/file-asset.model';
@@ -28,7 +28,7 @@ import { SortItemsPipe } from './order-items.pipe';
         DepthPaddingPipe,
         SortItemsPipe,
         ClickStopPropagationDirective,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class CodeTemplatesComponent implements OnChanges {

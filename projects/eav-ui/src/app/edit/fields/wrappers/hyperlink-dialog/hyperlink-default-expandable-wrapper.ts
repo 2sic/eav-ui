@@ -9,7 +9,7 @@ import { TranslateModule } from "@ngx-translate/core";
 import { FeatureIconWithDialogComponent } from 'projects/eav-ui/src/app/features/icons/feature-icon-with-dialog';
 import { FeatureNames } from '../../../../features/feature-names';
 import { FeaturesService } from '../../../../features/features.service';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { SignalEquals } from '../../../../shared/signals/signal-equals';
 import { FormConfigService } from "../../../form/form-config.service";
 import { FormsStateService } from "../../../form/forms-state.service";
@@ -35,7 +35,7 @@ import { WrappersCatalog } from "../wrappers.constants";
         MatIconModule,
         NgStyle,
         TranslateModule,
-        TippyDirective,
+        TooltipDirective,
         DialogPopupComponent,
         FieldHelperTextComponent,
         FeatureIconWithDialogComponent,

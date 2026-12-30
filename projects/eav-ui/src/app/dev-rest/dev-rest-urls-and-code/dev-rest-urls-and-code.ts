@@ -6,7 +6,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { DevRestBaseModel } from '..';
 import { transient } from '../../../../../core/transient';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { ClipboardService } from '../../shared/services/clipboard.service';
 import { InfoBoxComponent } from '../info-box/info-box';
 
@@ -17,7 +17,7 @@ import { InfoBoxComponent } from '../info-box/info-box';
     imports: [
         MatExpansionModule,
         MatButtonModule,
-        TippyDirective,
+        TooltipDirective,
         MatIconModule,
         InfoBoxComponent,
     ]

@@ -4,7 +4,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { ClickStopPropagationDirective } from '../../../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { FieldState } from '../../field-state';
 
 @Component({
@@ -17,7 +17,7 @@ import { FieldState } from '../../field-state';
         NgClass,
         MatIconModule,
         ClickStopPropagationDirective,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class PickerTextToggleComponent {

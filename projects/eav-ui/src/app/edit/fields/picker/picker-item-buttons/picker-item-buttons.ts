@@ -3,7 +3,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { classLog } from 'projects/shared/logging';
 import { ClickStopPropagationDirective } from '../../../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { computedObj } from '../../../../shared/signals/signal.utilities';
 import { PickerItem } from '../models/picker-item.model';
 import { PickerFeaturesItem } from '../picker-features.model';
@@ -20,7 +20,7 @@ const logSpecs = {
   imports: [
     MatButtonModule,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
     ClickStopPropagationDirective,
   ]
 })

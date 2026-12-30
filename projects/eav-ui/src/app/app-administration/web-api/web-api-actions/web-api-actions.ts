@@ -5,7 +5,7 @@ import { MatMenuModule } from '@angular/material/menu';
 import { ActivatedRoute, Router } from '@angular/router';
 import { GoToDevRest } from '../../../dev-rest/go-to-dev-rest';
 import { AgGridActionsBaseComponent } from '../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { WebApi } from '../../models/web-api.model';
 
 export type WebApiActionsVerb = 'code' | 'restApi';
@@ -22,7 +22,7 @@ export interface WebApiActionsParams {
     MatRippleModule,
     MatIconModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
   ],
 })
 export class WebApiActionsComponent extends AgGridActionsBaseComponent<WebApi, WebApiActionsVerb> {

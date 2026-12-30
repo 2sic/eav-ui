@@ -3,7 +3,7 @@ import { Component } from '@angular/core';
 import { MatRippleModule } from '@angular/material/core';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatListModule } from '@angular/material/list';
-import { TippyDirective } from 'projects/eav-ui/src/app/shared/directives/tippy.directive';
+import { TooltipDirective } from 'projects/eav-ui/src/app/shared/directives/tooltip.directive';
 import { PickerPartBaseComponent } from '../picker-part-base';
 
 @Component({
@@ -15,7 +15,7 @@ import { PickerPartBaseComponent } from '../picker-part-base';
         NgClass,
         MatRippleModule,
         MatListModule,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class PickerPillsComponent extends PickerPartBaseComponent { }

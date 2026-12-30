@@ -4,7 +4,7 @@ import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { AgGridActionsBaseComponent } from '../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { DataTypeCatalog } from '../../shared/fields/data-type-catalog';
 import { Field } from '../../shared/fields/field.model';
 import { InputTypeCatalog } from '../../shared/fields/input-type-catalog';
@@ -19,7 +19,7 @@ import { ContentTypeFieldsActions, ContentTypeFieldsActionsParams } from './cont
     MatIconModule,
     MatBadgeModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class ContentTypeFieldsActionsComponent

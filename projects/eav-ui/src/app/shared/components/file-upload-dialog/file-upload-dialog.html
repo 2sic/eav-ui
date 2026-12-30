@@ -77,7 +77,7 @@
     <div>
       <button
         mat-raised-button
-        tippy="Open file browser"
+        eavTooltip="Open file browser"
         [disabled]="uploading() || importForm.invalid"
         (click)="fileInput.click()"
       >
@@ -102,7 +102,7 @@
           mat-raised-button
           class="eav-app-catalog-button eav-action-button"
           [disabled]="uploading() || importForm.invalid"
-          tippy="Open app catalog"
+          eavTooltip="Open app catalog"
           (click)="toggleShowAppCatalog()"
         >
           Get recommended Apps from Catalog

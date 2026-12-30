@@ -9,7 +9,7 @@ export class GoToRecycleBin {
       icon: 'delete',
       svgIcon: false,
       path: `${part}-${GoToRecycleBin.route}`,
-      tippy: 'Recycle Bin to undelete data',
+      eavTooltip: 'Recycle Bin to undelete data',
       featureRequired: GoToRecycleBin.featureId,
     };
   }

@@ -7,7 +7,7 @@ import { MatSnackBar } from '@angular/material/snack-bar';
 import { transient } from '../../../../../../core';
 import { DocsLinkHelper } from '../../../admin-shared/docs-link-helper/docs-link-helper';
 import { GoToMetadata } from '../../../metadata';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { DialogSettings } from '../../../shared/models/dialog-settings.model';
 import { ItemIdHelper } from '../../../shared/models/item-id-helper';
 import { DialogRoutingService } from '../../../shared/routing/dialog-routing.service';
@@ -25,7 +25,7 @@ import { AppInternals } from '../../models/app-internals.model';
     MatIconModule,
     MatButtonModule,
     MatBadgeModule,
-    TippyDirective,
+    TooltipDirective,
     DocsLinkHelper,
   ]
 })

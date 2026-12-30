@@ -9,7 +9,7 @@
 
       @if (!item.isFolder) {
       <div class="file" [style]="item.depth | depthPadding: item.isFolder"
-        [ngClass]="{'active': isToggled(item.pathFromRoot, item.isShared) }" [tippy]="item.name" tippyShowDelay="750"
+        [ngClass]="{'active': isToggled(item.pathFromRoot, item.isShared) }" [eavTooltip]="item.name" eavTooltipShowDelay="750"
         (click)="openTemplate(item.pathFromRoot, item.isShared)">
         {{ item.name }}
       </div>
@@ -19,13 +19,13 @@
       <div>
         <div class="folder-name-wrapper" [ngClass]="{'app-shared-root': item.depth < 0}"
           [style]="item.depth + 1 | depthPadding: item.isFolder" (click)="toggleItem(item.pathFromRoot, item.isShared)">
-          <div class="folder-name" [tippy]="item.name" tippyShowDelay="750">
+          <div class="folder-name" [eavTooltip]="item.name" eavTooltipShowDelay="750">
             <mat-icon> {{ isToggled(item.pathFromRoot, item.isShared) ? 'keyboard_arrow_down' : 'keyboard_arrow_right'
               }}
             </mat-icon>
             <span>{{ item.name }}</span>
           </div>
-          <div class="add-item" tippy="Create file in this folder" tippyShowDelay="750" appClickStopPropagation
+          <div class="add-item" eavTooltip="Create file in this folder" eavTooltipShowDelay="750" appClickStopPropagation
             (click)="addFile(item.pathFromRoot, item.isShared)">
             <mat-icon>add</mat-icon>
           </div>
@@ -42,7 +42,7 @@
   </div>
 
   <div class="create-button-wrapper">
-    <button mat-icon-button [matMenuTriggerFor]="menu" tippy="Create file" tippyPlacement="left">
+    <button mat-icon-button [matMenuTriggerFor]="menu" eavTooltip="Create file" eavTooltipPlacement="left">
       <mat-icon>add</mat-icon>
     </button>
     <mat-menu #menu="matMenu">

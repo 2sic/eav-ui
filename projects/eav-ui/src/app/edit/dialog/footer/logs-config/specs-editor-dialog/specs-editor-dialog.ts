@@ -10,7 +10,7 @@ import {
 import { MatIconModule } from '@angular/material/icon';
 import { DialogHeaderComponent } from "projects/eav-ui/src/app/shared/dialog-header/dialog-header";
 import { MonacoEditorComponent } from '../../../../../monaco-editor/monaco-editor';
-import { TippyDirective } from '../../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../../shared/directives/tooltip.directive';
 @Component({
     imports: [
     MatDialogModule,
@@ -19,7 +19,7 @@ import { TippyDirective } from '../../../../../shared/directives/tippy.directive
     MatButtonModule,
     MatDialogActions,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
     DialogHeaderComponent,
 ],
     selector: 'app-monaco-editor-dialog',

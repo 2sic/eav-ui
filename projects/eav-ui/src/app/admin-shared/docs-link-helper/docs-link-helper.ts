@@ -1,7 +1,7 @@
 import { Component, input } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 
 @Component({
   selector: 'app-docs-link-helper',
@@ -10,7 +10,7 @@ import { TippyDirective } from '../../shared/directives/tippy.directive';
   imports: [
     MatIconModule,
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
   ],
 })
 export class DocsLinkHelper {

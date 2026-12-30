@@ -3,7 +3,7 @@ import { MatBadgeModule } from '@angular/material/badge';
 import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridActionsBaseComponent } from 'projects/eav-ui/src/app/shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from 'projects/eav-ui/src/app/shared/directives/tippy.directive';
+import { TooltipDirective } from 'projects/eav-ui/src/app/shared/directives/tooltip.directive';
 import { SiteLanguagePermissions } from '../../../../apps-management/models/site-language.model';
 import { LanguagesPermissionsActionsParams } from './languages-permissions-actions.models';
 
@@ -14,7 +14,7 @@ import { LanguagesPermissionsActionsParams } from './languages-permissions-actio
     MatRippleModule,
     MatIconModule,
     MatBadgeModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class LanguagesPermissionsActionsComponent

@@ -19,7 +19,7 @@ import { ColumnDefinitions } from '../../../shared/ag-grid/column-definitions';
 import { FileUploadDialogData, FileUploadMessageTypes, FileUploadResult } from '../../../shared/components/file-upload-dialog';
 import { defaultGridOptions } from '../../../shared/constants/default-grid-options.constants';
 import { DragAndDropDirective } from '../../../shared/directives/drag-and-drop.directive';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { EditForm } from '../../../shared/models/edit-form.model';
 import { ItemIdHelper } from '../../../shared/models/item-id-helper';
 import { SxcGridModule } from '../../../shared/modules/sxc-grid-module/sxc-grid.module';
@@ -45,7 +45,7 @@ interface BundleQuery {
     DragAndDropDirective,
     NgClass,
     MatProgressSpinnerModule,
-    TippyDirective,
+    TooltipDirective,
   ],
   templateUrl: './data-bundles.html',
   styleUrl: './data-bundles.scss'

@@ -1,7 +1,7 @@
 <div class="actions-component">
   <!-- Metadata Button -->
   <div class="eav-grid-action-button {{ highlightOrDisabled(enableMetadata) }}"
-    matRipple tippy="Metadata"
+    matRipple eavTooltip="Metadata"
     (click)="enableMetadata ? do('metadata') : ''"
   >
     <mat-icon [matBadge]="metadataCount" matBadgeColor="accent" matBadgeSize="small" [matBadgeDisabled]="!enableMetadata"
@@ -12,7 +12,7 @@
   <!-- Image Config Button -->
   <div class="eav-grid-action-button {{ highlightOrDisabled(enableImageConfig) }}"
     matRipple
-    tippy="{{ enableImageConfig ? 'Image Configuration' : 'no image configuration for this field' }}"
+    eavTooltip="{{ enableImageConfig ? 'Image Configuration' : 'no image configuration for this field' }}"
     (click)="enableImageConfig ? do('image') : ''">
     <mat-icon [matBadge]="imgConfigCount" matBadgeSize="small"
       [matBadgeHidden]="!imgConfigCount" matBadgePosition="below after" aria-hidden="false"
@@ -23,7 +23,7 @@
   <!-- Permissions Button -->
   <div class="eav-grid-action-button {{ highlightOrDisabled(enablePermissions) }}"
     matRipple
-    tippy="{{ enablePermissions ? 'Permissions' : 'no permissions to configure on this field' }}"
+    eavTooltip="{{ enablePermissions ? 'Permissions' : 'no permissions to configure on this field' }}"
     (click)="enablePermissions ? do('permissions') : ''">
     <mat-icon [matBadge]="field.Permissions.Count" matBadgeColor="accent" matBadgeSize="small" [matBadgeDisabled]="!enablePermissions"
       [matBadgeHidden]="!field.Permissions.Count" matBadgePosition="below after" aria-hidden="false"
@@ -33,14 +33,14 @@
 
   <!-- Share Button -->
   @if (shareOrInheritIcon() != '') {
-    <div class="eav-grid-action-button highlight" matRipple [tippy]="shareText()" (click)="do('shareOrInherit')">
+    <div class="eav-grid-action-button highlight" matRipple [eavTooltip]="shareText()" (click)="do('shareOrInherit')">
       <mat-icon aria-hidden="false">
         {{ shareOrInheritIcon() }}
       </mat-icon>
     </div>
   }
   @else {
-    <div class="eav-grid-action-button disabled eav-hover-icon-div" matRipple [tippy]="shareText()" (click)="do('shareOrInherit')">
+    <div class="eav-grid-action-button disabled eav-hover-icon-div" matRipple [eavTooltip]="shareText()" (click)="do('shareOrInherit')">
       <mat-icon aria-hidden="false" class="eav-hover-icon disabled">
         share
       </mat-icon>
@@ -48,7 +48,7 @@
   }
 
   <!-- More Button -->
-  <div class="eav-grid-action-button highlight" matRipple tippy="More" [matMenuTriggerFor]="menu">
+  <div class="eav-grid-action-button highlight" matRipple eavTooltip="More" [matMenuTriggerFor]="menu">
     <mat-icon>more_horiz</mat-icon>
   </div>
 </div>

@@ -5,14 +5,14 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { LightSpeedActions } from '../../../admin-shared/lightspeed-action/lightspeed-action';
 import { AgGridActionsBaseComponent } from '../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { App } from '../../models/app.model';
 
 @Component({
   selector: 'app-apps-list-actions',
   templateUrl: './apps-list-actions.html',
   imports: [
-    TippyDirective,
+    TooltipDirective,
     MatIconModule,
     MatBadgeModule,
     MatRippleModule,

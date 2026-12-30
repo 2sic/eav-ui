@@ -20,12 +20,12 @@
           <!-- visual Drag-Handle if sortable -->
           @if (features().multiValue) {
             <mat-icon class="item-title__icon"
-              tippyTranslate="Fields.Picker.DragMove"
-              [tippyDisabled]="ui().disabled">
+              eavTooltipTranslate="Fields.Picker.DragMove"
+              [eavTooltipDisabled]="ui().disabled">
               drag_handle
             </mat-icon>
           }
-          <span class="item-title__text" [tippy]="item.tooltip">
+          <span class="item-title__text" [eavTooltip]="item.tooltip" [eavTooltipAllowHtml]="item.tooltipIsHtml">
             {{ item.label }}
           </span>
         </div>

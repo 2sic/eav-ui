@@ -3,8 +3,8 @@
     <div>
       <div
         class="collapsible-header section"
-        [tippyTranslate]="'SourceEditorSnippets.' + section.key + '.Help'"
-        tippyShowDelay="750"
+        [eavTooltipTranslate]="'SourceEditorSnippets.' + section.key + '.Help'"
+        eavTooltipShowDelay="750"
         (click)="toggleSection(section.key)"
       >
         <mat-icon>
@@ -17,8 +17,8 @@
           <div>
             <div
               class="collapsible-header folder"
-              [tippyTranslate]="'SourceEditorSnippets.' + section.key + '.' + folder.key + '.Help'"
-              tippyShowDelay="750"
+              [eavTooltipTranslate]="'SourceEditorSnippets.' + section.key + '.' + folder.key + '.Help'"
+              eavTooltipShowDelay="750"
               (click)="toggleFolder(folder.key)"
             >
               <mat-icon>
@@ -30,15 +30,15 @@
               @for (snippet of folder.value | objectToArray; track snippet) {
                 <div class="snippet">
                   <div class="snippet-label">
-                    <div matRipple class="text" [tippy]="snippet.snip" tippyShowDelay="750" (click)="addSnippet(snippet.snip)">
+                    <div matRipple class="text" [eavTooltip]="snippet.snip" eavTooltipShowDelay="750" (click)="addSnippet(snippet.snip)">
                       {{ snippet.label }}
                     </div>
                     @if (snippet.more) {
-                      <mat-icon tippy="Show More" tippyShowDelay="750" (click)="toggleMore(snippet.key)">
+                      <mat-icon eavTooltip="Show More" eavTooltipShowDelay="750" (click)="toggleMore(snippet.key)">
                         {{ toggledMores.includes(snippet.key) ? 'more_vert' : 'more_horiz' }}
                       </mat-icon>
                     }
-                    <mat-icon tippy="Show Help" tippyShowDelay="750" appClickStopPropagation (click)="toggleInfo(snippet.key)"
+                    <mat-icon eavTooltip="Show Help" eavTooltipShowDelay="750" appClickStopPropagation (click)="toggleInfo(snippet.key)"
                       >info</mat-icon
                     >
                   </div>
@@ -56,10 +56,10 @@
                     @for (more of snippet.more | objectToArray; track more) {
                       <div>
                         <div class="snippet-label">
-                          <div matRipple class="text text-more" [tippy]="more.snip" tippyShowDelay="750" (click)="addSnippet(more.snip)">
+                          <div matRipple class="text text-more" [eavTooltip]="more.snip" eavTooltipShowDelay="750" (click)="addSnippet(more.snip)">
                             {{ more.label }}
                           </div>
-                          <mat-icon tippy="Show Help" tippyShowDelay="750" appClickStopPropagation (click)="toggleInfo(more.key)"
+                          <mat-icon eavTooltip="Show Help" eavTooltipShowDelay="750" appClickStopPropagation (click)="toggleInfo(more.key)"
                             >info</mat-icon
                           >
                         </div>

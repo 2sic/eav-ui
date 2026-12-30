@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
 import { Feature } from '../../../features/models/feature.model';
 import { AgGridCellRendererBaseComponent } from '../../../shared/ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 
 @Component({
   selector: 'app-features-list-enabled-reason',
   templateUrl: './features-list-enabled-reason.html',
-  imports: [TippyDirective]
+  imports: [TooltipDirective]
 })
 export class FeaturesListEnabledReasonComponent
   extends AgGridCellRendererBaseComponent<Feature, boolean> {

@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { computedObj } from '../../../../shared/signals/signal.utilities';
 import { FieldHelperTextComponent } from '../../help-text/field-help-text';
 import { PickerListComponent } from '../picker-list/picker-list';
@@ -21,7 +21,7 @@ import { PickerTextComponent } from '../picker-text/picker-text';
         MatButtonModule,
         MatMenuModule,
         MatIconModule,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class PickerDialogComponent extends PickerPartBaseComponent {

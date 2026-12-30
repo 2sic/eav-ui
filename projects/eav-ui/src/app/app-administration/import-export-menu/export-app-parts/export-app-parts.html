@@ -18,7 +18,7 @@
           }
           <mat-option [value]="dropdownInsertValue">Other...</mat-option>
         </mat-select>
-        <button class="enable" mat-icon-button matTextSuffix [tippy]="lockScope ? 'Unlock' : 'Lock'">
+        <button class="enable" mat-icon-button matTextSuffix [eavTooltip]="lockScope ? 'Unlock' : 'Lock'">
           <mat-icon appClickStopPropagation (click)="unlockScope()">
             {{ lockScope ? 'lock' : 'lock_open' }}
           </mat-icon>
@@ -92,7 +92,7 @@
     <button
       mat-button
       class="eav-button__with-icon"
-      tippy="Export selected Parts"
+      eavTooltip="Export selected Parts"
       [disabled]="loading() || isExporting()"
       (click)="exportAppParts()"
     >

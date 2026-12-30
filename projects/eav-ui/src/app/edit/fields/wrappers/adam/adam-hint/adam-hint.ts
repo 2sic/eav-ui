@@ -3,7 +3,7 @@ import { MatDividerModule } from '@angular/material/divider';
 import { MatIconModule } from '@angular/material/icon';
 import { TranslateModule } from '@ngx-translate/core';
 import { FeaturesService } from '../../../../../features/features.service';
-import { TippyDirective } from '../../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../../shared/directives/tooltip.directive';
 import { FeatureNames } from './../../../../../features/feature-names';
 
 @Component({
@@ -15,7 +15,7 @@ import { FeatureNames } from './../../../../../features/feature-names';
         MatDividerModule,
         MatIconModule,
         TranslateModule,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class AdamHintComponent {

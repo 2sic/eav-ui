@@ -11,7 +11,7 @@ import { MatTreeModule } from '@angular/material/tree';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { transient } from '../../../../../../../core/transient';
 import { classLog } from '../../../../../../../shared/logging';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { GlobalConfigService } from '../../../../shared/services/global-config.service';
 import { computedObj, signalObj } from '../../../../shared/signals/signal.utilities';
 import { DebugFields } from '../../../edit-debug';
@@ -51,7 +51,7 @@ const logSpecs = {
     MatTreeModule,
     TranslateModule,
     PickerItemButtonsComponent,
-    TippyDirective,
+    TooltipDirective,
     PickerPreviewLabelComponent,
     PickerItemPreviewComponent,
   ]

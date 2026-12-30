@@ -3,7 +3,7 @@
   <div #dialog class="c-ew__dialog mat-elevation-z24 u-border-radius">
     <div [ngClass]="{ 'c-ew__dialog-header mat-elevation-z2': open() }">
       <mat-card appearance="raised" class="mat-elevation-z0">
-        <button mat-icon-button class="back-arrow" tippyTranslate="Form.Buttons.Return.Tip" (click)="closeDialog()">
+        <button mat-icon-button class="back-arrow" eavTooltipTranslate="Form.Buttons.Return.Tip" (click)="closeDialog()">
           <mat-icon>arrow_back</mat-icon>
         </button>
         <span class="title mat-headline-4">{{ basics().label }}</span>

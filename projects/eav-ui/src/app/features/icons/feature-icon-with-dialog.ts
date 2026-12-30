@@ -1,6 +1,6 @@
 import { Component, input } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { FeatureComponentBase } from '../shared/feature-component-base';
 
 @Component({
@@ -9,7 +9,7 @@ import { FeatureComponentBase } from '../shared/feature-component-base';
   styleUrls: ['./feature-icon-with-dialog.scss'],
   imports: [
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class FeatureIconWithDialogComponent extends FeatureComponentBase {

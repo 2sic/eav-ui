@@ -1,10 +1,10 @@
 <div class="editor-root" appToggleDebug [ngClass]="{ 'sxc-dark': monacoOptions.theme === '2sxc-dark' }">
   <div class="editor-side-toolbar">
-    <div class="button" [ngClass]="{ 'active': activeExplorer === Explorers.Templates }" tippy="Templates"
+    <div class="button" [ngClass]="{ 'active': activeExplorer === Explorers.Templates }" eavTooltip="Templates"
       (click)="toggleExplorer(Explorers.Templates)">
       <mat-icon>file_copy</mat-icon>
     </div>
-    <div class=" button" [ngClass]="{ 'active': activeExplorer === Explorers.Snippets }" tippy="Snippets"
+    <div class=" button" [ngClass]="{ 'active': activeExplorer === Explorers.Snippets }" eavTooltip="Snippets"
       (click)="toggleExplorer(Explorers.Snippets)">
       <mat-icon>code</mat-icon>
     </div>
@@ -24,7 +24,7 @@
                   'modified': tab.isModified,
                   'loading': tab.isLoading
                   }" (click)="openView(tab.viewKey)">
-            <div class="tab-label-container" [tippy]="tab.label" tippyShowDelay="750">
+            <div class="tab-label-container" [eavTooltip]="tab.label" eavTooltipShowDelay="750">
               @if (tab.viewKey.shared) {
                 <mat-icon class="icon-shared">share</mat-icon>
               }
@@ -42,7 +42,7 @@
                   color="white"
                 ></mat-spinner>
               }
-              <mat-icon class="tab-action icon-close" tippy="Close" appClickStopPropagation
+              <mat-icon class="tab-action icon-close" eavTooltip="Close" appClickStopPropagation
                 (click)="closeEditor(tab.viewKey)">close</mat-icon>
             </div>
           </div>
@@ -61,7 +61,7 @@
       class="eav-action-button"
       matFab
       mat-elevation-z24
-      tippy="Click to save or CTRL + S"
+      eavTooltip="Click to save or CTRL + S"
       (click)="save()"
     >
       <mat-icon>done</mat-icon>

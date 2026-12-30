@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridCellRendererBaseComponent } from '../../shared/ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { Field } from '../../shared/fields/field.model';
 import { InputTypeHelpers } from '../../shared/fields/input-type-helpers';
 
@@ -13,7 +13,7 @@ import { InputTypeHelpers } from '../../shared/fields/input-type-helpers';
   imports: [
     MatRippleModule,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class ContentTypeFieldsTitleComponent

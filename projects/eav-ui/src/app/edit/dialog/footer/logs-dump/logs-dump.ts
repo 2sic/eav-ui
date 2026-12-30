@@ -2,7 +2,7 @@ import { DatePipe, NgClass } from '@angular/common';
 import { Component } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { LogEntry, LoggingService, LogSeverities } from '../../../shared/services/logging.service';
 import { LogsConfigComponent } from "../logs-config/logs-config";
 
@@ -16,7 +16,7 @@ import { LogsConfigComponent } from "../logs-config/logs-config";
     MatIconModule,
     MatButtonModule,
     LogsConfigComponent,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class LogsDumpComponent {

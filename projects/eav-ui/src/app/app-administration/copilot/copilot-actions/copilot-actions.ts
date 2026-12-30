@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridActionsBaseComponent } from '../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { DataCopilotConfiguration } from '../copilot-generator';
 
 @Component({
@@ -11,7 +11,7 @@ import { DataCopilotConfiguration } from '../copilot-generator';
   imports: [
     MatRippleModule,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ],
 })
 export class CopilotActionsComponent extends AgGridActionsBaseComponent<DataCopilotConfiguration, 'generate' | 'delete'> {}

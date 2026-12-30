@@ -7,7 +7,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { TranslateModule } from '@ngx-translate/core';
 import { openFeaturesUsedButUnlicensedDialog } from '../../../features/dialogs/features-used-but-unlicensed-dialog';
 import { FeaturesService } from '../../../features/features.service';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { FormConfigService } from '../../form/form-config.service';
 import { FormPublishingService } from '../../form/form-publishing.service';
 import { FormsStateService } from '../../form/forms-state.service';
@@ -26,7 +26,7 @@ import { PublishStatusDialogComponent } from './publish-status-dialog/publish-st
         LanguageSwitcherComponent,
         UpperCasePipe,
         TranslateModule,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class EditDialogHeaderComponent {

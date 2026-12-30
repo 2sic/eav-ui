@@ -2,7 +2,7 @@ import { Component, Inject, OnInit } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
 import { MatIconModule } from '@angular/material/icon';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { HelpPopupData } from './help-popup.models';
 
 @Component({
@@ -10,7 +10,7 @@ import { HelpPopupData } from './help-popup.models';
     templateUrl: './help-popup.html',
     imports: [
         MatButtonModule,
-        TippyDirective,
+        TooltipDirective,
         MatIconModule,
     ]
 })

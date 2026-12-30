@@ -12,7 +12,7 @@ import { SaveJsReturnData } from '../../edit/dialog/dialogRouteState.model';
 import { GridWithHelpComponent, HelpTextConst } from '../../shared/ag-grid/grid-with-help/grid-with-help';
 import { defaultGridOptions } from '../../shared/constants/default-grid-options.constants';
 import { DragAndDropDirective } from '../../shared/directives/drag-and-drop.directive';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { EditForm } from '../../shared/models/edit-form.model';
 import { ItemIdHelper } from '../../shared/models/item-id-helper';
 import { SxcGridModule } from '../../shared/modules/sxc-grid-module/sxc-grid.module';
@@ -39,7 +39,7 @@ import { ExtensionInfoDialog } from './info-dialog/extension-info-dialog';
     SxcGridModule,
     DragAndDropDirective,
     GridWithHelpComponent,
-    TippyDirective,
+    TooltipDirective,
     MatChipsModule,
   ]
 })

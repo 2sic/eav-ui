@@ -14,7 +14,7 @@
       class="mat-tab-group-fit-height mat-tab-group-fancy-scrollbar default-fonts">
       <!-- Introduction -->
       <mat-tab>
-        <div *matTabLabel class="mat-tab-label-box" tippy="Introduction">
+        <div *matTabLabel class="mat-tab-label-box" eavTooltip="Introduction">
           <mat-icon>emoji_objects</mat-icon>
           <span>Introduction</span>
         </div>
@@ -24,7 +24,7 @@
       <!-- Absolute / Virtual URLs -->
       <mat-tab>
         <div *matTabLabel class="mat-tab-label-box"
-          [tippy]="(vm.scenario.useVirtual ? 'Virtual ' : 'Absolute ') + 'REST URLs'">
+          [eavTooltip]="(vm.scenario.useVirtual ? 'Virtual ' : 'Absolute ') + 'REST URLs'">
           <mat-icon>code_curly</mat-icon>
           <span>Call {{ vm.scenario.useVirtual ? 'Virtual' : 'Absolute' }} REST URLs</span>
         </div>
@@ -45,7 +45,7 @@
       </mat-tab>
       <!-- Permissions explained -->
       <mat-tab>
-        <div *matTabLabel class="mat-tab-label-box" tippy="Permissions">
+        <div *matTabLabel class="mat-tab-label-box" eavTooltip="Permissions">
           <mat-icon>person</mat-icon>
           <span>Permissions ({{ vm.permissions.length }})</span>
           @if (!vm.permissions.length) {
@@ -56,7 +56,7 @@
       </mat-tab>
       <!-- HTTP Headers Explained -->
       <mat-tab>
-        <div *matTabLabel class="mat-tab-label-box" tippy="HTTP headers and auto">
+        <div *matTabLabel class="mat-tab-label-box" eavTooltip="HTTP headers and auto">
           <mat-icon>perm_device_information</mat-icon>
           <span>HTTP headers & &nbsp;<code>/auto/</code></span>
         </div>

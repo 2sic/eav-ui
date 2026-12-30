@@ -5,7 +5,7 @@
       <mat-slide-toggle color="primary" (change)="toggleDifficulty($event)" />
     </div>
     @for (group of sorted() | keyvalue; track trackGroups($index, group)) {
-      <div class="collapsible" [tippy]="guiTypes[group.key].UiHint || group.key" tippyShowDelay="750"
+      <div class="collapsible" [eavTooltip]="guiTypes[group.key].UiHint || group.key" eavTooltipShowDelay="750"
         (click)="toggleItem(group.key)">
         <mat-icon>{{ guiTypes[group.key].Icon || guiTypes.Unknown.Icon }}</mat-icon>
         <span>{{ guiTypes[group.key].Label ?? guiTypes[group.key].Name ?? group.key }}</span>
@@ -14,7 +14,7 @@
         <div class="list">
           @for (dataSource of group.value; track trackDataSources($index, dataSource)) {
             <div class="list-item"
-              [tippy]="dataSource.UiHint || dataSource.Name" tippyShowDelay="750" (click)="addDataSource(dataSource)">
+              [eavTooltip]="dataSource.UiHint || dataSource.Name" eavTooltipShowDelay="750" (click)="addDataSource(dataSource)">
               <mat-icon>{{ dataSource.Icon || guiTypes.Unknown.Icon }}</mat-icon>
               <span>{{ dataSource.Name }}</span>
             </div>

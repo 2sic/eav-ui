@@ -16,7 +16,7 @@ export class GoToDevRest {
     icon: GoToDevRest.icon,
     svgIcon: true,
     path: GoToDevRest.routeData,
-    tippy: 'Rest-Api Data'
+    eavTooltip: 'Rest-Api Data'
   };
 
   static routeQueryDefinition = {
@@ -24,7 +24,7 @@ export class GoToDevRest {
     icon: GoToDevRest.icon,
     svgIcon: true,
     path: GoToDevRest.routeQuery,
-    tippy: 'Rest-Api Queries'
+    eavTooltip: 'Rest-Api Queries'
   };
 
   static routeWebApiDefinition = {

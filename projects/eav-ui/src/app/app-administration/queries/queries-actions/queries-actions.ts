@@ -4,7 +4,7 @@ import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { AgGridActionsBaseComponent } from '../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { Query } from '../../models/query.model';
 import { QueriesActionsParams, QueryActions } from './queries-actions-models';
 
@@ -16,7 +16,7 @@ import { QueriesActionsParams, QueryActions } from './queries-actions-models';
     MatIconModule,
     MatBadgeModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class QueriesActionsComponent

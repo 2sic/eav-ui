@@ -5,7 +5,7 @@ import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
 import { Of } from '../../../../../../core';
 import { classLog } from '../../../../../../shared/logging';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { EavWindow } from '../../../shared/models/eav-window.model';
 import { UserPreferences } from '../../../shared/user/user-preferences.service';
 import { DataDumpComponent } from './data-dump/data-dump';
@@ -28,7 +28,7 @@ declare const window: EavWindow;
         DataDumpComponent,
         FormulaDesignerComponent,
         LogsDumpComponent,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class EditDialogFooterComponent {

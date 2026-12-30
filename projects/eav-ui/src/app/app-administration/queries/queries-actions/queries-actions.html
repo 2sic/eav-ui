@@ -1,10 +1,10 @@
 <div class="actions-component">
-  <div class="eav-grid-action-button highlight" matRipple tippy="Edit" (click)="do(actions.Edit)">
+  <div class="eav-grid-action-button highlight" matRipple eavTooltip="Edit" (click)="do(actions.Edit)">
     <mat-icon>edit</mat-icon>
   </div>
 
   @if (!data._EditInfo.DisableMetadata) {
-    <div class="eav-grid-action-button highlight" matRipple tippy="Metadata" (click)="do(actions.Metadata)">
+    <div class="eav-grid-action-button highlight" matRipple eavTooltip="Metadata" (click)="do(actions.Metadata)">
       <mat-icon
         [matBadge]="data.Metadata?.length"
         matBadgeColor="accent"
@@ -34,7 +34,7 @@
   }
 
   @if (!data._EditInfo.DisableEdit && enablePermissions) {
-    <div class="eav-grid-action-button highlight" matRipple tippy="Permissions" (click)="do(actions.Permissions)">
+    <div class="eav-grid-action-button highlight" matRipple eavTooltip="Permissions" (click)="do(actions.Permissions)">
       <mat-icon
         [matBadge]="data._Permissions.Count"
         matBadgeColor="accent"
@@ -63,7 +63,7 @@
     </div>
   }
 
-  <div class="eav-grid-action-button highlight" matRipple tippy="More" [matMenuTriggerFor]="menu">
+  <div class="eav-grid-action-button highlight" matRipple eavTooltip="More" [matMenuTriggerFor]="menu">
     <mat-icon>more_horiz</mat-icon>
   </div>
 </div>

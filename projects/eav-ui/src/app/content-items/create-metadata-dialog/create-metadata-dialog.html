@@ -61,7 +61,7 @@
         }
         <mat-slide-toggle
           color="accent"
-          [tippy]="
+          [eavTooltip]="
             vm.guidedMode
               ? 'Guided mode helps you select options that work'
               : 'Manual mode is for advanced uses and allows you to insert any values'
@@ -162,7 +162,7 @@
                 class="eav-selection-suffix-button"
                 type="button"
                 [ngClass]="{ active: vm.guidedKey }"
-                tippy="Pick existing value"
+                eavTooltip="Pick existing value"
                 (click)="toggleGuidedKey(true)"
               >
                 <mat-icon class="eav-icon">search</mat-icon>
@@ -172,7 +172,7 @@
                 class="eav-selection-suffix-button"
                 type="button"
                 [ngClass]="{ active: !vm.guidedKey }"
-                tippy="Manual entry"
+                eavTooltip="Manual entry"
                 (click)="toggleGuidedKey(false)"
               >
                 <mat-icon class="eav-icon">text_fields</mat-icon>

@@ -1,8 +1,8 @@
 <div class="nav-component-wrapper">
   <div mat-mdc-dialog-title>
     <div class="dialog-title-box">
-      <div [tippy]="view()?.viewTooltip">View: {{ view()?.viewUsageName }}</div>
-      <button mat-icon-button tippy="Close dialog" (click)="closeDialog()">
+      <div [eavTooltip]="view()?.viewTooltip">View: {{ view()?.viewUsageName }}</div>
+      <button mat-icon-button eavTooltip="Close dialog" (click)="closeDialog()">
         <mat-icon>close</mat-icon>
       </button>
     </div>

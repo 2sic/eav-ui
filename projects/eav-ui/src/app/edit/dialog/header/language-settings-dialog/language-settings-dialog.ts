@@ -9,7 +9,7 @@ import { DialogHeaderComponent } from "projects/eav-ui/src/app/shared/dialog-hea
 import { SaveCloseButtonFabComponent } from "projects/eav-ui/src/app/shared/modules/save-close-button-fab/save-close-button-fab";
 import { UserLanguageService } from "projects/eav-ui/src/app/shared/services/user-language.service";
 import { transient } from '../../../../../../../core/transient';
-import { TippyDirective } from "../../../../shared/directives/tippy.directive";
+import { TooltipDirective } from "../../../../shared/directives/tooltip.directive";
 import { LanguageService } from '../../../localization/language.service';
 import { isCtrlEnter } from "../../main/keyboard-shortcuts";
 import { getLanguageOptions } from '../language-switcher/language-switcher.helpers';
@@ -24,7 +24,7 @@ import { LanguagePart } from "./LanguageDropdown/language-part.enum";
     MatDialogModule,
     MatIconModule,
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
     MatFormFieldModule,
     MatSelectModule,
     LanguageDropdownComponent,

@@ -12,7 +12,7 @@ import { DialogHeaderComponent } from "projects/eav-ui/src/app/shared/dialog-hea
 import { transient } from '../../../../../../../../core/transient';
 import { ClipboardService } from '../../../../..//shared/services/clipboard.service';
 import { MonacoEditorComponent } from '../../../../../monaco-editor/monaco-editor';
-import { TippyDirective } from '../../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../../shared/directives/tooltip.directive';
 @Component({
     imports: [
     MatDialogModule,
@@ -22,7 +22,7 @@ import { TippyDirective } from '../../../../../shared/directives/tippy.directive
     MatDialogActions,
     ClipboardModule,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
     DialogHeaderComponent,
 ],
     selector: 'app-monaco-editor-dialog',

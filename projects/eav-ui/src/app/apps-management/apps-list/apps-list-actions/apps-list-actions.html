@@ -2,8 +2,8 @@
   <!-- Global/Inherited button for shared apps (if enabled) -->
   <div
     class="eav-grid-action-button icon"
-    [tippy]="app.IsGlobal ? 'This app is global' : app.IsInherited ? 'This app is inherited' : ''"
-    [tippyDisabled]="!app.IsGlobal && !app.IsInherited">
+    [eavTooltip]="app.IsGlobal ? 'This app is global' : app.IsInherited ? 'This app is inherited' : ''"
+    [eavTooltipDisabled]="!app.IsGlobal && !app.IsInherited">
     @if (app.IsGlobal) {
       <mat-icon>foundation</mat-icon>
     }
@@ -18,7 +18,7 @@
     [params]="params"
     [lightSpeed]="app.LightSpeed"></app-lightspeed-action>
   <!-- More button -->
-  <div class="eav-grid-action-button highlight" matRipple tippy="More" [matMenuTriggerFor]="menu">
+  <div class="eav-grid-action-button highlight" matRipple eavTooltip="More" [matMenuTriggerFor]="menu">
     <mat-icon>more_horiz</mat-icon>
   </div>
 

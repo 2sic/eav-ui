@@ -1,11 +1,11 @@
 <div class="license-info-menu">
   <div>
-    <button mat-button="outlined" (click)="openAllPanels()" tippy="Open All Licenses">
+    <button mat-button="outlined" (click)="openAllPanels()" eavTooltip="Open All Licenses">
       Expand All
       <mat-icon class="eav-icon">expand_all</mat-icon>
     </button>
 
-    <button mat-button="outlined" (click)="closeAllPanels()" tippy="Close All Licenses">
+    <button mat-button="outlined" (click)="closeAllPanels()" eavTooltip="Close All Licenses">
       Collapse All
       <mat-icon class="eav-icon">collapse_all</mat-icon>
     </button>
@@ -24,7 +24,7 @@
     <mat-expansion-panel #panel>
       <mat-expansion-panel-header>
         <mat-panel-title>
-          <mat-icon class="panel-icon" [tippy]="license.IsEnabled ? 'License is active' : 'License is not active'">{{
+          <mat-icon class="panel-icon" [eavTooltip]="license.IsEnabled ? 'License is active' : 'License is not active'">{{
             license.IsEnabled ? 'check_circle_outline' : 'cancel'
           }}</mat-icon>
           <div>
@@ -54,7 +54,7 @@
 </mat-accordion>
 
 <mat-dialog-actions align="start">
-  <button mat-button class="eav-button__with-icon" tippy="Registration" (click)="openRegistration()">
+  <button mat-button class="eav-button__with-icon" eavTooltip="Registration" (click)="openRegistration()">
     <mat-icon class="eav-icon">app_registration</mat-icon>
     <span>Registration</span>
   </button>

@@ -2,14 +2,14 @@ import { NgClass, NgTemplateOutlet } from '@angular/common';
 import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridCellRendererBaseComponent } from '../../ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../directives/tippy.directive';
+import { TooltipDirective } from '../../directives/tooltip.directive';
 import { AgBoolCellIconsDefault, AgBoolCellIconSetting, AgBoolCellIconSettings, AgBoolCellIconsParams } from './ag-bool-icon-params';
 
 @Component({
   selector: 'app-ag-bool-icon-renderer',
   templateUrl: './ag-bool-icon-renderer.html',
   imports: [
-    TippyDirective,
+    TooltipDirective,
     MatIconModule,
     NgClass,
     NgTemplateOutlet

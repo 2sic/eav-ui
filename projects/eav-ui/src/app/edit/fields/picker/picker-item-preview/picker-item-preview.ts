@@ -1,6 +1,6 @@
 import { Component, computed, input } from '@angular/core';
 import { MatIcon } from '@angular/material/icon';
-import { NgxTippyModule } from 'ngx-tippy-wrapper';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { FieldSettingsWithPickerSource } from '../../../../../../../edit-types/src/PickerSources';
 import { PickerItem } from '../models/picker-item.model';
 
@@ -15,7 +15,7 @@ const debug = false;
   styleUrl: './picker-item-preview.scss',
   imports: [
     MatIcon,
-    NgxTippyModule,
+    TooltipDirective,
   ]
 })
 export class PickerItemPreviewComponent {

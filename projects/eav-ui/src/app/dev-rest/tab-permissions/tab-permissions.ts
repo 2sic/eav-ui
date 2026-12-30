@@ -8,7 +8,7 @@ import { transient } from '../../../../../core';
 import { GoToPermissions } from '../../permissions/go-to-permissions';
 import { ColumnDefinitions } from '../../shared/ag-grid/column-definitions';
 import { defaultGridOptions } from '../../shared/constants/default-grid-options.constants';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { SxcGridModule } from '../../shared/modules/sxc-grid-module/sxc-grid.module';
 import { DialogRoutingService } from '../../shared/routing/dialog-routing.service';
 
@@ -17,7 +17,7 @@ import { DialogRoutingService } from '../../shared/routing/dialog-routing.servic
     templateUrl: './tab-permissions.html',
     imports: [
         MatButtonModule,
-        TippyDirective,
+        TooltipDirective,
         MatIconModule,
         MatBadgeModule,
         SxcGridModule,

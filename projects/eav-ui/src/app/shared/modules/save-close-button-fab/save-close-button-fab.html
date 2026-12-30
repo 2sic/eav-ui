@@ -2,8 +2,8 @@
   <ng-template extendedFabSpeedDialTriggerContent>
     <button
       [type]="triggerOnFormSubmit() ? 'submit' : 'button'"
-      [tippy]="(label() | translate) + ' (' + ('Form.Buttons.ActionAndCloseShortcut' | translate) + ')'"
-      tippyShowDelay="500"
+      [eavTooltip]="(label() | translate) + ' (' + ('Form.Buttons.ActionAndCloseShortcut' | translate) + ')'"
+      eavTooltipShowDelay="500"
       [ngClass]="ngClass()"
       [disabled]="isDisabled"
       (click)="onClick($event)"

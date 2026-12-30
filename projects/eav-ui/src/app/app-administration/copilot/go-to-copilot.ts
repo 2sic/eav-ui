@@ -9,8 +9,8 @@ export class GoToCopilot {
       icon: 'support_agent',
       svgIcon: false,
       path: `${CopilotSpecs[part]?.route || part}-${GoToCopilot.route}`,
-      // tippy: `Autogenerate ${partNameForTooltip}`
-      tippy: CopilotSpecs[part]?.teaser,
+      // eavTooltip: `Autogenerate ${partNameForTooltip}`
+      eavTooltip: CopilotSpecs[part]?.teaser,
     };
   }
 }

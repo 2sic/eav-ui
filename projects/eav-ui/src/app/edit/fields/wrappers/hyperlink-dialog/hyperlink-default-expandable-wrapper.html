@@ -15,8 +15,8 @@
       <!-- image / icon -->
       <div
         class="thumbnail-before-input"
-        tippyTranslate="Fields.Hyperlink.Default.Fullscreen"
-        [tippyDisabled]="ui().disabled"
+        eavTooltipTranslate="Fields.Hyperlink.Default.Fullscreen"
+        [eavTooltipDisabled]="ui().disabled"
         [ngClass]="{
           'icon-before-input': uiValue() && !preV.isImage,
           'thumbnail-before-input--disabled': ui().disabled,
@@ -25,7 +25,7 @@
         (click)="expandDialog()"
       >
         @if (uiValue() && !preV.isImage) {
-          <mat-icon [tippy]="preV.url" tippyPlacement="right" [svgIcon]="preV.icon"></mat-icon>
+          <mat-icon [eavTooltip]="preV.url" eavTooltipPlacement="right" [svgIcon]="preV.icon"></mat-icon>
         }
       </div>
       <!-- field -->
@@ -42,8 +42,8 @@
             <input
               matInput
               class="eav-translate-on-dblclick"
-              tippyTranslate="Fields.Hyperlink.Default.Tooltip"
-              tippyPlacement="top"
+              eavTooltipTranslate="Fields.Hyperlink.Default.Tooltip"
+              eavTooltipPlacement="top"
               [placeholder]="basics().placeholder"
               (change)="setValue($event)"
               [disabled]="ui().disabled"
@@ -71,7 +71,7 @@
                   <button
                     mat-icon-button
                     class="c-ew__preview-suffix-icon"
-                    tippyTranslate="Fields.Hyperlink.Default.Fullscreen"
+                    eavTooltipTranslate="Fields.Hyperlink.Default.Fullscreen"
                     appClickStopPropagation
                     [disabled]="ui().disabled"
                     (click)="expandDialog()"
@@ -85,16 +85,16 @@
                   appClickStopPropagation
                   [disabled]="!adamItem()?._imageConfigurationContentType"
                   [ngClass]="{ 'metadata-exists': adamItem()?._imageConfigurationId > 0 }"
-                  tippyTranslate="Fields.Hyperlink.AdamFileManager.ImageSettings"
+                  eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.ImageSettings"
                   (click)="openImageConfiguration(adamItem())"
                 >
                   <mat-icon
-                    [tippyTranslate]="
+                    [eavTooltipTranslate]="
                       enableImageConfiguration()
                         ? 'Fields.Hyperlink.AdamFileManager.ImageSettingsUnavailable'
                         : 'Fields.Hyperlink.AdamFileManager.ImageSettingsDisabled'
                     "
-                    [tippyDisabled]="adamItem()?._imageConfigurationContentType"
+                    [eavTooltipDisabled]="adamItem()?._imageConfigurationContentType"
                     >filter_center_focus</mat-icon
                   >
                 </button>
@@ -102,7 +102,7 @@
                   <button
                     mat-icon-button
                     class="c-ew__preview-suffix-icon"
-                    tippyTranslate="Fields.Hyperlink.Default.PageTip"
+                    eavTooltipTranslate="Fields.Hyperlink.Default.PageTip"
                     appClickStopPropagation
                     [disabled]="ui().disabled"
                     (click)="openPagePicker()"
@@ -121,7 +121,7 @@
             <div class="hyperlink-floating" fxHide fxShow.gt-xs>
               <div class="hyperlink-floating__value">{{ uiValue() }}</div>
               <div class="hyperlink-floating__url-box">
-                <a [href]="preV.url" target="_blank" tabindex="-1" class="hyperlink-floating__url" [tippy]="preV.url">
+                <a [href]="preV.url" target="_blank" tabindex="-1" class="hyperlink-floating__url" [eavTooltip]="preV.url">
                   <span>{{ preV.floatingText }}</span>
                 </a>
               </div>

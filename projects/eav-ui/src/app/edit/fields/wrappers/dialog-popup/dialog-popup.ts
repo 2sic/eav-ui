@@ -9,7 +9,7 @@ import { transient } from 'projects/core';
 import { computedObj } from 'projects/eav-ui/src/app/shared/signals/signal.utilities';
 import { FeatureNames } from '../../../../features/feature-names';
 import { FeaturesService } from '../../../../features/features.service';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { ExtendedFabSpeedDialImports } from '../../../../shared/modules/extended-fab-speed-dial/extended-fab-speed-dial.imports';
 import { EntityFormStateService } from '../../../entity-form/entity-form-state.service';
 import { FormConfigService } from '../../../form/form-config.service';
@@ -33,7 +33,7 @@ import { WrappersCatalog } from '../wrappers.constants';
         MatIconModule,
         TranslateModule,
         ...ExtendedFabSpeedDialImports,
-        TippyDirective,
+        TooltipDirective,
         CommonModule,
     ]
 })

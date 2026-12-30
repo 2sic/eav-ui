@@ -6,7 +6,7 @@
         [class.disabled]="!canEditExtension()"
         class="eav-grid-action-button default-link highlight"
         matRipple
-        tippy="Edit Extension configuration"
+        eavTooltip="Edit Extension configuration"
       >
         <mat-icon>edit</mat-icon>
       </a>
@@ -15,7 +15,7 @@
         (click)="do('info')"
         class="eav-grid-action-button default-link highlight"
         matRipple
-        tippy="View Extension information">
+        eavTooltip="View Extension information">
         <mat-icon>info</mat-icon>
       </a>
     }
@@ -24,7 +24,7 @@
       [class.disabled]="!canEditExtension() || !extHasConfig()"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Download Extension ZIP"
+      eavTooltip="Download Extension ZIP"
     >
       <mat-icon>cloud_download</mat-icon>
     </a>
@@ -33,7 +33,7 @@
       [class.disabled]="canEditExtension()"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Delete Extension"
+      eavTooltip="Delete Extension"
     >
       <mat-icon>delete</mat-icon>
     </a>
@@ -44,7 +44,7 @@
       [class.disabled]="!hasSettings()"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Edit Extension Settings"
+      eavTooltip="Edit Extension Settings"
     >
       <mat-icon>settings</mat-icon>
     </a>
@@ -53,7 +53,7 @@
       [class.disabled]="!hasResources()"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Edit Extension Resources"
+      eavTooltip="Edit Extension Resources"
     >
       <mat-icon>translate</mat-icon>
     </a>
@@ -62,7 +62,7 @@
       [class.disabled]="canEditExtension()"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Inspect Extension"
+      eavTooltip="Inspect Extension"
     >
       <mat-icon>frame_inspect</mat-icon>
     </a>

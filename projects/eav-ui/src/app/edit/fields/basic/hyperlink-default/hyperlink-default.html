@@ -5,7 +5,7 @@
         <button
           matMiniFab
           color="accent"
-          tippyTranslate="Fields.Hyperlink.Default.AdamTip"
+          eavTooltipTranslate="Fields.Hyperlink.Default.AdamTip"
           [disabled]="ui().disabled"
           (click)="toggleAdam(false, false)"
         >
@@ -17,16 +17,16 @@
         color="primary"
         [disabled]="!adamItem()?._imageConfigurationContentType"
         [ngClass]="{ 'metadata-exists': adamItem()?._imageConfigurationId > 0 }"
-        tippyTranslate="Fields.Hyperlink.AdamFileManager.ImageSettings"
+        eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.ImageSettings"
         (click)="openImageConfiguration(adamItem())"
       >
         <mat-icon
-          [tippyTranslate]="
+          [eavTooltipTranslate]="
             enableImageConfiguration()
               ? 'Fields.Hyperlink.AdamFileManager.ImageSettingsUnavailable'
               : 'Fields.Hyperlink.AdamFileManager.ImageSettingsDisabled'
           "
-          [tippyDisabled]="adamItem()?._imageConfigurationContentType"
+          [eavTooltipDisabled]="adamItem()?._imageConfigurationContentType"
           >filter_center_focus</mat-icon
         >
       </button>
@@ -34,7 +34,7 @@
         <button
           matMiniFab
           color="primary"
-          tippyTranslate="Fields.Hyperlink.Default.PageTip"
+          eavTooltipTranslate="Fields.Hyperlink.Default.PageTip"
           [disabled]="ui().disabled"
           (click)="openPagePicker()"
         >
@@ -45,7 +45,7 @@
         <button
           matMiniFab
           color="primary"
-          tippyTranslate="Fields.Hyperlink.Default.MoreOptions"
+          eavTooltipTranslate="Fields.Hyperlink.Default.MoreOptions"
           [disabled]="ui().disabled"
           [matMenuTriggerFor]="menu"
         >
@@ -91,8 +91,8 @@
               <input
                 matInput
                 [formControlName]="config.fieldName"
-                tippyTranslate="Fields.Hyperlink.Default.Tooltip"
-                tippyPlacement="top"
+                eavTooltipTranslate="Fields.Hyperlink.Default.Tooltip"
+                eavTooltipPlacement="top"
                 [placeholder]="basics().placeholder"
                 [required]="basics().required"
                 appPasteClipboardImage
@@ -106,7 +106,7 @@
               <div class="hyperlink-floating">
                 <div class="hyperlink-floating__value">{{ uiValue() }}</div>
                 <div class="hyperlink-floating__url-box">
-                  <a [href]="preV.url" target="_blank" class="hyperlink-floating__url" [tippy]="preV.url">
+                  <a [href]="preV.url" target="_blank" class="hyperlink-floating__url" [eavTooltip]="preV.url">
                     <span>{{ preV.floatingText }}</span>
                   </a>
                 </div>
@@ -124,7 +124,7 @@
                 </a>
               } @else {
                 <!-- icon -->
-                <a [href]="preV.url" target="_blank" [tippy]="preV.url" tippyPlacement="right">
+                <a [href]="preV.url" target="_blank" [eavTooltip]="preV.url" eavTooltipPlacement="right">
                   <div class="preview-icon-box">
                     <mat-icon [svgIcon]="preV.icon"></mat-icon>
                   </div>

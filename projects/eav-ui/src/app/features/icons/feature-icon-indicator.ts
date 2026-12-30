@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { FeatureComponentBase } from '../shared/feature-component-base';
 
 @Component({
@@ -8,7 +8,7 @@ import { FeatureComponentBase } from '../shared/feature-component-base';
   templateUrl: './feature-icon-indicator.html',
   imports: [
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class FeatureIconIndicatorComponent extends FeatureComponentBase { }

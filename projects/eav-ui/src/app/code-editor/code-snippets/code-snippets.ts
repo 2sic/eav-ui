@@ -4,7 +4,7 @@ import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { TranslateModule } from '@ngx-translate/core';
 import { ClickStopPropagationDirective } from '../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { ArrayHelpers } from '../../shared/helpers/array.helpers';
 import { SafeHtmlPipe } from '../../shared/pipes/safe-html.pipe';
 import { SnippetsSets } from '../models/snippet.model';
@@ -21,7 +21,7 @@ import { ObjectToArrayPipe } from './object-to-array.pipe';
         TranslateModule,
         ObjectToArrayPipe,
         ClickStopPropagationDirective,
-        TippyDirective,
+        TooltipDirective,
         SafeHtmlPipe,
     ]
 })

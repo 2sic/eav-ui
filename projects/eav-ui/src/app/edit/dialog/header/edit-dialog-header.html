@@ -4,7 +4,7 @@
     mat-icon-button
     class="eav-exit-button"
     (click)="close()"
-    [tippyTranslate]="'Form.Buttons.' + (config.isParentDialog ? 'Exit' : 'Return') + '.Tip'"
+    [eavTooltipTranslate]="'Form.Buttons.' + (config.isParentDialog ? 'Exit' : 'Return') + '.Tip'"
   >
     <mat-icon class="eav-icon">{{ config.isParentDialog ? 'clear' : 'arrow_back' }}</mat-icon>
   </button>
@@ -20,17 +20,17 @@
 
   <!-- END -->
   @if (readOnly().isReadOnly) {
-    <mat-icon class="eav-hint-icon" [tippyTranslate]="'General.ReadOnlyHint.' + readOnly().reason"> lock </mat-icon>
+    <mat-icon class="eav-hint-icon" [eavTooltipTranslate]="'General.ReadOnlyHint.' + readOnly().reason"> lock </mat-icon>
   }
   @if (config.isCopy) {
-    <mat-icon class="eav-hint-icon" tippyTranslate="General.CopyHint"> file_copy </mat-icon>
+    <mat-icon class="eav-hint-icon" eavTooltipTranslate="General.CopyHint"> file_copy </mat-icon>
   }
   <button
     mat-button
     class="eav-publish-button"
     [disabled]="readOnly().isReadOnly"
     (click)="openPublishStatusDialog()"
-    [tippyTranslate]="'PublishStatus.' + publishMode() + '.Tip'"
+    [eavTooltipTranslate]="'PublishStatus.' + publishMode() + '.Tip'"
   >
     <span class="eav-publish-mode">
       {{ 'PublishStatus.Label' | translate }}
@@ -38,7 +38,7 @@
     </span>
   </button>
   @if (showLicenseWarning()) {
-    <button mat-button tippyTranslate="License-EditUi-Warning-Tooltip" (click)="openUnlicensedDialog()">
+    <button mat-button eavTooltipTranslate="License-EditUi-Warning-Tooltip" (click)="openUnlicensedDialog()">
       {{ 'License-EditUi-Warning-Label' | translate }} 🛡️
     </button>
   }

@@ -119,7 +119,7 @@ export class AppRecycleBin {
           headerName: 'Actions',
           cellRenderer: (params: any) => {
             return `
-                  <div class="eav-grid-action-button highlight" data-action="restore" matRipple tippy="Restore" style="display: inline-flex; align-items: center; gap: 6px; padding: 0 28px;">
+                  <div class="eav-grid-action-button highlight" data-action="restore" matRipple eavTooltip="Restore" style="display: inline-flex; align-items: center; gap: 6px; padding: 0 28px;">
                     <span class="material-symbols-outlined">autorenew</span>
                     <span>Restore</span>
                   </div>

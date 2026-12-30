@@ -2,7 +2,7 @@
 <p>
   This target <code>{{ data().name }}</code> has {{ data().permissions.length }} permissions
   configured.
-  <button mat-icon-button tippy="Open permissions" (click)="openPermissions()">
+  <button mat-icon-button eavTooltip="Open permissions" (click)="openPermissions()">
     @if (data().permissions.length) {
       <mat-icon [matBadge]="data().permissions.length" matBadgeColor="accent" matBadgeSize="small"
         matBadgePosition="below after" aria-hidden="false">

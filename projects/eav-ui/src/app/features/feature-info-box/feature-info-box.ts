@@ -1,7 +1,7 @@
 import { Component, input } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { TranslateModule } from '@ngx-translate/core';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { computedObj } from '../../shared/signals/signal.utilities';
 import { FeatureComponentBase } from '../shared/feature-component-base';
 
@@ -12,7 +12,7 @@ import { FeatureComponentBase } from '../shared/feature-component-base';
   imports: [
     MatIconModule,
     TranslateModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class FeatureInfoBoxComponent extends FeatureComponentBase {

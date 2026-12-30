@@ -6,7 +6,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { TranslateModule } from '@ngx-translate/core';
 import { FeatureIconIndicatorComponent } from '../../../../../features/icons/feature-icon-indicator';
-import { TippyDirective } from '../../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../../shared/directives/tooltip.directive';
 import { computedObj } from '../../../../../shared/signals/signal.utilities';
 import { FormConfigService } from '../../../../form/form-config.service';
 import { FormsStateService } from '../../../../form/forms-state.service';
@@ -31,7 +31,7 @@ import { TranslateMenuHelpers } from './translate-menu.helpers';
     MatIconModule,
     FeatureIconIndicatorComponent,
     TranslateModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class TranslateMenuComponent {

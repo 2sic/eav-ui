@@ -4,7 +4,7 @@
       class="eav-grid-action-button highlight {{ isTitle ? '' : suitableForTitle ? 'hover-only' : 'no-button' }}"
       [attr.disabled]="isTitle || !suitableForTitle"
       matRipple
-      tippy="Use as title field"
+      eavTooltip="Use as title field"
       (click)="setTitle()"
     >
       <mat-icon>star</mat-icon>

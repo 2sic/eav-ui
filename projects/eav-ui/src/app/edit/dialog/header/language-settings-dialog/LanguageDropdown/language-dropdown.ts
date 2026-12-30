@@ -5,7 +5,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { MatSelectModule } from '@angular/material/select';
 import { TranslateModule } from '@ngx-translate/core';
-import { TippyDirective } from 'projects/eav-ui/src/app/shared/directives/tippy.directive';
+import { TooltipDirective } from 'projects/eav-ui/src/app/shared/directives/tooltip.directive';
 import { UserLanguageService } from 'projects/eav-ui/src/app/shared/services/user-language.service';
 import { LanguageOption } from '../../language-switcher/language-switcher.helpers';
 import { LanguagePart } from './language-part.enum';
@@ -18,7 +18,7 @@ import { LanguagePart } from './language-part.enum';
     MatDialogModule,
     MatIconModule,
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
     MatFormFieldModule,
     MatSelectModule,
     TranslateModule

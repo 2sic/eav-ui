@@ -18,7 +18,7 @@ import { ContentItemsService } from '../../content-items/services/content-items.
 import { FeatureSummary } from '../../features/models';
 import { ColumnDefinitions } from '../../shared/ag-grid/column-definitions';
 import { defaultGridOptions } from '../../shared/constants/default-grid-options.constants';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { EditForm } from '../../shared/models/edit-form.model';
 import { ItemIdHelper } from '../../shared/models/item-id-helper';
 import { RichResult } from '../../shared/models/rich-result';
@@ -53,7 +53,7 @@ export type DataCopilotConfiguration = {
     MatSelectModule,
     MatTableModule,
     RouterOutlet,
-    TippyDirective,
+    TooltipDirective,
     SxcGridModule,
   ]
 })
