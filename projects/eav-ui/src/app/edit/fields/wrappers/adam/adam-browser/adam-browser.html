@@ -8,7 +8,7 @@
     >
       @if (!disabled() && allowAddButtons()) {
         <!-- click to upload -->
-        <div class="dz-preview dropzone-adam" (click)="openUploadClick($event)" tippyTranslate="Fields.Hyperlink.AdamFileManager.UploadTip">
+        <div class="dz-preview dropzone-adam" (click)="openUploadClick($event)" eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.UploadTip">
           <div class="dz-image adam-browse-background-icon adam-browse-background">
             <mat-icon>cloud_upload</mat-icon>
             <div class="adam-upload-label">
@@ -30,7 +30,7 @@
           [config]="config"
           [elementType]="'element'"
           class="dz-preview dropzone-adam paste-image"
-          tippyTranslate="Fields.Hyperlink.AdamFileManager.UploadPasteTip"
+          eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.UploadPasteTip"
           (click)="openFeatureInfoDialog()"
         >
           <div class="dz-image adam-browse-background-icon adam-browse-background">
@@ -60,7 +60,7 @@
       }
       <!-- add folder -->
       @if (!adamConfig().maxDepthReached && !disabled() && allowAddButtons()) {
-        <div class="dz-preview" (click)="addFolder()" tippyTranslate="Fields.Hyperlink.AdamFileManager.NewFolderTip">
+        <div class="dz-preview" (click)="addFolder()" eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.NewFolderTip">
           <div class="dz-image adam-browse-background-icon adam-browse-background">
             <mat-icon svgIcon="folder-plus"></mat-icon>
             <div class="adam-short-label">{{ 'Fields.Hyperlink.AdamFileManager.NewFolder' | translate }}</div>
@@ -70,7 +70,7 @@
       }
       <!-- browse up a folder -->
       @if (adamConfig().subfolder !== '' || (adamConfig().usePortalRoot && adamConfig().subfolder !== adamConfig().rootSubfolder)) {
-        <div class="dz-preview" (click)="goUp()" tippyTranslate="Fields.Hyperlink.AdamFileManager.BackFolderTip">
+        <div class="dz-preview" (click)="goUp()" eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.BackFolderTip">
           <div class="dz-image adam-browse-background-icon adam-browse-background">
             <mat-icon svgIcon="folder"></mat-icon>
             <div class="adam-short-label">{{ 'Fields.Hyperlink.AdamFileManager.BackFolder' | translate }}</div>
@@ -94,7 +94,7 @@
                   (click)="del(item)"
                   appClickStopPropagation
                   class="adam-delete-button"
-                  tippyTranslate="Fields.Hyperlink.AdamFileManager.Delete"
+                  eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.Delete"
                   [ngClass]="{ 'adam-button-disabled': disabled() }"
                   >clear</mat-icon
                 >
@@ -103,7 +103,7 @@
                   (click)="rename(item)"
                   appClickStopPropagation
                   class="adam-rename-button"
-                  tippyTranslate="Fields.Hyperlink.AdamFileManager.Edit"
+                  eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.Edit"
                   [ngClass]="{ 'adam-button-disabled': disabled() }"
                   >edit</mat-icon
                 >
@@ -117,7 +117,7 @@
                 class="adam-tag"
                 appClickStopPropagation
                 [ngClass]="{ 'metadata-exists': item._metadataId > 0 }"
-                tippy="{{ item._metadataContentType }}: {{ item._metadataId }}"
+                eavTooltip="{{ item._metadataContentType }}: {{ item._metadataId }}"
                 (click)="editItemMetadata(item, item._metadataContentType, item._metadataId)"
                 >local_offer</mat-icon
               >
@@ -150,7 +150,7 @@
                   (click)="del(item)"
                   appClickStopPropagation
                   class="adam-delete-button"
-                  tippyTranslate="Fields.Hyperlink.AdamFileManager.Delete"
+                  eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.Delete"
                   [ngClass]="{ 'adam-button-disabled': disabled() }"
                   >clear</mat-icon
                 >
@@ -159,7 +159,7 @@
                   (click)="rename(item)"
                   appClickStopPropagation
                   class="adam-rename-button"
-                  tippyTranslate="Fields.Hyperlink.AdamFileManager.Edit"
+                  eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.Edit"
                   [ngClass]="{ 'adam-button-disabled': disabled() }"
                   >edit</mat-icon
                 >
@@ -171,7 +171,7 @@
                 <span>#{{ item.Id }} - {{ item._displaySize }} KB</span>
               </div>
               <a class="adam-link-button" target="_blank" [href]="item.Url" appClickStopPropagation>
-                <mat-icon tippyTranslate="Fields.Hyperlink.AdamFileManager.Show">open_in_new</mat-icon>
+                <mat-icon eavTooltipTranslate="Fields.Hyperlink.AdamFileManager.Show">open_in_new</mat-icon>
               </a>
               @if (item.Type === 'image') {
                 <mat-icon
@@ -181,7 +181,7 @@
                     'adam-button-disabled': !item._imageConfigurationContentType,
                     'metadata-exists': item._imageConfigurationId > 0,
                   }"
-                  [tippyTranslate]="
+                  [eavTooltipTranslate]="
                     item._imageConfigurationContentType
                       ? 'Fields.Hyperlink.AdamFileManager.ImageSettings'
                       : 'Fields.Hyperlink.AdamFileManager.ImageSettingsDisabled'
@@ -197,7 +197,7 @@
                 class="adam-tag"
                 appClickStopPropagation
                 [ngClass]="{ 'metadata-exists': item._metadataId > 0 }"
-                tippy="{{ item._metadataContentType }}: {{ item._metadataId }}"
+                eavTooltip="{{ item._metadataContentType }}: {{ item._metadataId }}"
                 (click)="editItemMetadata(item, item._metadataContentType, item._metadataId)"
                 >local_offer</mat-icon
               >

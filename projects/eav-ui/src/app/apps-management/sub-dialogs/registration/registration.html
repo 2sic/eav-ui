@@ -26,7 +26,7 @@
       <b>Status:</b> {{ systemInfoSet()?.License.Owner ? "this system is registered to " +
       systemInfoSet()?.License.Owner : "this system is not yet registered" }}
       <br>
-      <b>Fingerprint:</b> <span [tippy]="'Click to copy to clipboard'"
+      <b>Fingerprint:</b> <span [eavTooltip]="'Click to copy to clipboard'"
         (click)="clipboard.copyToClipboard(systemInfoSet()?.System.Fingerprint)"> {{ systemInfoSet()?.System.Fingerprint
         }}</span>
       <br>
@@ -50,13 +50,13 @@
         </mat-card-content>
         <mat-card-actions align="start">
           @if (systemInfoSet()) {
-          <button mat-button class="eav-button__with-icon" tippy="Register"
+          <button mat-button class="eav-button__with-icon" eavTooltip="Register"
             (click)="openLicenseRegistration(systemInfoSet())">
             <mat-icon class="eav-icon">app_registration</mat-icon>
             <span>Register</span>
           </button>
           }
-          <button mat-button class="eav-button__with-icon" tippy="Retrieve license" (click)="retrieveLicense()">
+          <button mat-button class="eav-button__with-icon" eavTooltip="Retrieve license" (click)="retrieveLicense()">
             <mat-icon class="eav-icon">download_for_offline</mat-icon>
             <span>Retrieve license</span>
           </button>
@@ -77,11 +77,11 @@
             Click on the fingerprint above to copy it to your clipboard.
           </p>
           <div class="card-actions">
-            <button mat-button class="eav-button__with-icon" tippy="Register" (click)="registerManually()">
+            <button mat-button class="eav-button__with-icon" eavTooltip="Register" (click)="registerManually()">
               <mat-icon class="eav-icon">app_registration</mat-icon>
               <span>Register Manually</span>
             </button>
-            <button mat-button class="eav-button__with-icon" tippy="Upload license" (click)="openLicenseUpload()">
+            <button mat-button class="eav-button__with-icon" eavTooltip="Upload license" (click)="openLicenseUpload()">
               <mat-icon class="eav-icon">cloud_upload</mat-icon>
               <span>Upload license</span>
             </button>

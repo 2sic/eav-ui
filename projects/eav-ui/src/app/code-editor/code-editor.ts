@@ -19,7 +19,7 @@ import { MonacoEditorComponent as MonacoEditorComponent_1 } from '../monaco-edit
 import { BaseComponent } from '../shared/components/base';
 import { keyIsShared, keyItems } from '../shared/constants/session.constants';
 import { ClickStopPropagationDirective } from '../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../shared/directives/tippy.directive';
+import { TooltipDirective } from '../shared/directives/tooltip.directive';
 import { ToggleDebugDirective } from '../shared/directives/toggle-debug.directive';
 import { ViewOrFileIdentifier } from '../shared/models/edit-form.model';
 import { RxHelpers } from '../shared/rxJs/rx.helpers';
@@ -50,7 +50,7 @@ import { SourceService } from './services/source.service';
     MonacoEditorComponent_1,
     MatButtonModule,
     ClickStopPropagationDirective,
-    TippyDirective,
+    TooltipDirective,
     ToggleDebugDirective,
     TranslateModule,
   ],

@@ -1,7 +1,7 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
-import { TippyDirective } from "../directives/tippy.directive";
+import { TooltipDirective } from "../directives/tooltip.directive";
 
 @Component({
   selector: 'app-dialog-header',
@@ -9,7 +9,7 @@ import { TippyDirective } from "../directives/tippy.directive";
   imports: [
     MatIconModule,
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class DialogHeaderComponent {

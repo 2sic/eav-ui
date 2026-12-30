@@ -1,11 +1,11 @@
 <div class="actions-component">
-  <a class="eav-grid-action-button default-link highlight" matRipple tippy="Clone" [href]="cloneUrl">
+  <a class="eav-grid-action-button default-link highlight" matRipple eavTooltip="Clone" [href]="cloneUrl">
     <mat-icon>file_copy</mat-icon>
   </a>
-  <div class="eav-grid-action-button highlight" matRipple tippy="Export" (click)="do('export')">
+  <div class="eav-grid-action-button highlight" matRipple eavTooltip="Export" (click)="do('export')">
     <mat-icon>cloud_download</mat-icon>
   </div>
-  <div class="eav-grid-action-button highlight" matRipple tippy="More" [matMenuTriggerFor]="menu">
+  <div class="eav-grid-action-button highlight" matRipple eavTooltip="More" [matMenuTriggerFor]="menu">
     <mat-icon>more_horiz</mat-icon>
   </div>
 </div>

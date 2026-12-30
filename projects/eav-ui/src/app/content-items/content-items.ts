@@ -26,7 +26,7 @@ import { defaultGridOptions } from '../shared/constants/default-grid-options.con
 import { keyFilters } from '../shared/constants/session.constants';
 import { DialogHeaderComponent } from "../shared/dialog-header/dialog-header";
 import { DragAndDropDirective } from '../shared/directives/drag-and-drop.directive';
-import { TippyDirective } from '../shared/directives/tippy.directive';
+import { TooltipDirective } from '../shared/directives/tooltip.directive';
 import { ToggleDebugDirective } from '../shared/directives/toggle-debug.directive';
 import { DataTypeCatalog } from '../shared/fields/data-type-catalog';
 import { Field } from '../shared/fields/field.model';
@@ -77,7 +77,7 @@ const logSpecs = {
     DragAndDropDirective,
     ToggleDebugDirective,
     SxcGridModule,
-    TippyDirective,
+    TooltipDirective,
     GridWithHelpComponent,
     DialogHeaderComponent,
   ]

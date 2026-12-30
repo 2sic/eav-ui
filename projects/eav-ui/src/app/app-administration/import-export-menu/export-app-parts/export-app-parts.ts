@@ -12,7 +12,7 @@ import { FieldHintComponent } from '../../../shared/components/field-hint/field-
 import { dropdownInsertValue } from '../../../shared/constants/dropdown-insert-value.constant';
 import { eavConstants, ScopeOption } from '../../../shared/constants/eav.constants';
 import { ClickStopPropagationDirective } from '../../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { ContentInfoEntity, ContentInfoTemplate } from '../../models/content-info.model';
 import { ContentTypesService } from '../../services/content-types.service';
 import { ExportAppPartsService } from '../../services/export-app-parts.service';
@@ -32,7 +32,7 @@ import { ExportAppPartsService } from '../../services/export-app-parts.service';
     MatDialogActions,
     FieldHintComponent,
     ClickStopPropagationDirective,
-    TippyDirective,
+    TooltipDirective,
     MatDialogModule,
   ]
 })

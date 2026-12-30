@@ -3,7 +3,7 @@ import { Component, inject, input, OnInit } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 import { FeatureIconIndicatorComponent } from "../../../features/icons/feature-icon-indicator";
-import { TippyDirective } from '../../directives/tippy.directive';
+import { TooltipDirective } from '../../directives/tooltip.directive';
 import { NavItem } from '../../models/nav-item.model';
 
 @Component({
@@ -15,7 +15,7 @@ import { NavItem } from '../../models/nav-item.model';
     NgClass,
     RouterLink,
     RouterLinkActive,
-    TippyDirective,
+    TooltipDirective,
     FeatureIconIndicatorComponent
 ]
 })

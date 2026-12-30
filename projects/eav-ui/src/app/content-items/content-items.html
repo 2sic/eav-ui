@@ -59,23 +59,23 @@
     </ag-grid-angular>
     <mat-dialog-actions class="eav-dialog-actions">
       <div class="eav-dialog-actions-div">
-        <a [href]="urlToRecycleBin()" mat-button class="eav-button__with-icon" tippy="Go to Recycle Bin" tippyPlacement="top">
+        <a [href]="urlToRecycleBin()" mat-button class="eav-button__with-icon" eavTooltip="Go to Recycle Bin" eavTooltipPlacement="top">
           <mat-icon class="eav-icon">delete</mat-icon>
           <span>Recycle Bin</span>
         </a>
-        <a [href]="urlToExportContent()" mat-button class="eav-button__with-icon" tippy="Export xml list" tippyPlacement="top">
+        <a [href]="urlToExportContent()" mat-button class="eav-button__with-icon" eavTooltip="Export xml list" eavTooltipPlacement="top">
           <mat-icon class="eav-icon">cloud_download</mat-icon>
           <span>Data</span>
         </a>
-        <a [href]="urlToImportContent()" mat-button class="eav-button__with-icon" tippy="Import xml list" tippyPlacement="top">
+        <a [href]="urlToImportContent()" mat-button class="eav-button__with-icon" eavTooltip="Import xml list" eavTooltipPlacement="top">
           <mat-icon class="eav-icon">cloud_upload</mat-icon>
           <span>Data</span>
         </a>
-        <a [href]="urlToImportItem()" mat-button class="eav-button__with-icon" tippy="Import single json item" tippyPlacement="top">
+        <a [href]="urlToImportItem()" mat-button class="eav-button__with-icon" eavTooltip="Import single json item" eavTooltipPlacement="top">
           <mat-icon class="eav-icon">cloud_upload</mat-icon>
           <span>Item</span>
         </a>
-        <button mat-button class="eav-button__with-icon" tippy="Create metadata" tippyPlacement="top" (click)="createMetadata()">
+        <button mat-button class="eav-button__with-icon" eavTooltip="Create metadata" eavTooltipPlacement="top" (click)="createMetadata()">
           <mat-icon class="eav-icon">local_offer</mat-icon>
           <span>Create Metadata</span>
         </button>
@@ -84,8 +84,8 @@
           mat-button
           class="eav-button__with-icon"
           color="accent"
-          tippy="Print filter to console"
-          tippyPlacement="top"
+          eavTooltip="Print filter to console"
+          eavTooltipPlacement="top"
           (click)="debugFilter()"
         >
           <mat-icon class="eav-icon">filter_list</mat-icon>
@@ -93,7 +93,7 @@
         </button>
         }
       </div>
-      <a [href]="urlToNewItem()" matFab mat-elevation-z24 class="grid-fab" tippy="Add item">
+      <a [href]="urlToNewItem()" matFab mat-elevation-z24 class="grid-fab" eavTooltip="Add item">
         <mat-icon>add</mat-icon>
       </a>
     </mat-dialog-actions>

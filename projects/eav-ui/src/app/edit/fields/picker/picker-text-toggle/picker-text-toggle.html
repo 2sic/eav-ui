@@ -5,7 +5,7 @@
         mat-icon-button
         class="eav-suffix-button"
         [ngClass]="isTextMode() ? '' : 'active'"
-        tippyTranslate="Fields.String.Dropdown"
+        eavTooltipTranslate="Fields.String.Dropdown"
         [disabled]="csDisabled()"
         appClickStopPropagation
         (click)="isTextMode() ? toggleFreeText(csDisabled()) : null"
@@ -18,7 +18,7 @@
         mat-icon-button
         class="eav-suffix-button"
         [ngClass]="isTextMode() ? 'active' : ''"
-        tippyTranslate="Fields.String.Freetext"
+        eavTooltipTranslate="Fields.String.Freetext"
         [disabled]="csDisabled()"
         appClickStopPropagation
         (click)="isTextMode() ? null : toggleFreeText(csDisabled())"

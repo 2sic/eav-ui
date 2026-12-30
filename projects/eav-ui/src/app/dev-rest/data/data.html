@@ -4,7 +4,7 @@
     <div class="dialog-title-box">
       <div>Using REST with Data of <code>{{ vm.name }}</code></div>
       <!-- @if (!isSideNavContent) {
-      <button mat-icon-button tippy="Close dialog" (click)="closeDialog()">
+      <button mat-icon-button eavTooltip="Close dialog" (click)="closeDialog()">
         <mat-icon>close</mat-icon>
       </button>
       } -->
@@ -19,7 +19,7 @@
       class="mat-tab-group-fit-height mat-tab-group-fancy-scrollbar default-fonts">
       <!-- Introduction -->
       <mat-tab>
-        <div *matTabLabel class="mat-tab-label-box" tippy="Introduction">
+        <div *matTabLabel class="mat-tab-label-box" eavTooltip="Introduction">
           <mat-icon>emoji_objects</mat-icon>
           <span>Introduction</span>
         </div>
@@ -29,7 +29,7 @@
       <!-- Absolute / Virtual URLs -->
       <mat-tab>
         <div *matTabLabel class="mat-tab-label-box"
-          [tippy]="(vm.scenario.useVirtual ? 'Virtual ' : 'Absolute ') + 'REST URLs'">
+          [eavTooltip]="(vm.scenario.useVirtual ? 'Virtual ' : 'Absolute ') + 'REST URLs'">
           <mat-icon svgIcon="code-curly"></mat-icon>
           <span>Call {{ vm.scenario.useVirtual ? 'Virtual' : 'Absolute' }} REST URLs</span>
         </div>
@@ -39,7 +39,7 @@
       </mat-tab>
       <!-- Permissions explained -->
       <mat-tab>
-        <div *matTabLabel class="mat-tab-label-box" tippy="Permissions">
+        <div *matTabLabel class="mat-tab-label-box" eavTooltip="Permissions">
           <mat-icon>person</mat-icon>
           <span>Permissions ({{ vm.permissions.length }})</span>
           @if (!vm.permissions.length) {
@@ -50,7 +50,7 @@
       </mat-tab>
       <!-- HTTP Headers Explained -->
       <mat-tab>
-        <div *matTabLabel class="mat-tab-label-box" tippy="HTTP headers and auto">
+        <div *matTabLabel class="mat-tab-label-box" eavTooltip="HTTP headers and auto">
           <mat-icon>perm_device_information</mat-icon>
           <span>HTTP headers & &nbsp;<code>/auto/</code></span>
         </div>

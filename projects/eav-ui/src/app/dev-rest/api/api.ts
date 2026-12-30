@@ -17,7 +17,7 @@ import { DevRestBase } from '..';
 import { transient } from '../../../../../core';
 import { classLog } from '../../../../../shared/logging';
 import { SourceService } from '../../code-editor/services/source.service';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { RxTapDebug } from '../../shared/logging/rx-debug-dbg';
 import { Context } from '../../shared/services/context';
 import { DevRestUrlsAndCodeComponent } from '../dev-rest-urls-and-code/dev-rest-urls-and-code';
@@ -41,7 +41,7 @@ const pathToApi = 'app/{appname}/{endpointPath}/{action}';
   styleUrls: ['../dev-rest-all.scss', '../header-selector.scss', './api.scss'],
   imports: [
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
     MatIconModule,
     RouterOutlet,
     SelectorWithHelpComponent,

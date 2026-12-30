@@ -4,7 +4,7 @@
       [href]="params.urlTo('createUpdateMetaData', data)"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Description and more"
+      eavTooltip="Description and more"
     >
       <mat-icon>edit</mat-icon>
     </a>
@@ -19,7 +19,7 @@
       [href]="params.urlTo('openMetadata', data)"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Metadata"
+      eavTooltip="Metadata"
     >
       <mat-icon
         [matBadge]="data.Metadata.length"
@@ -51,7 +51,7 @@
       [href]="params.urlTo('openPermissions', data)"
       class="eav-grid-action-button default-link highlight"
       matRipple
-      tippy="Permissions"
+      eavTooltip="Permissions"
     >
       <mat-icon
         [matBadge]="data.Permissions.Count"
@@ -80,7 +80,7 @@
 
   <div
     class="eav-grid-action-button highlight"
-    matRipple tippy="More"
+    matRipple eavTooltip="More"
     [matMenuTriggerFor]="menu"
   >
     <mat-icon>more_horiz</mat-icon>

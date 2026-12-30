@@ -4,14 +4,14 @@
       <ng-container *ngTemplateOutlet="showIcon"></ng-container>
     </a>
   } @else {
-    <div class="icon-cell icon" [ngClass]="{'clickable': cellData.clickable }" [tippy]="cellData.tooltip">
+    <div class="icon-cell icon" [ngClass]="{'clickable': cellData.clickable }" [eavTooltip]="cellData.tooltip">
       <mat-icon>{{ cellData.icon }}</mat-icon>
     </div>
   }
 </div>
 
 <ng-template #showIcon>
-  <div class="icon-cell icon" [ngClass]="{'clickable': cellData.clickable }" [tippy]="cellData.tooltip">
+  <div class="icon-cell icon" [ngClass]="{'clickable': cellData.clickable }" [eavTooltip]="cellData.tooltip">
     <mat-icon>{{ cellData.icon }}</mat-icon>
   </div>
 </ng-template>

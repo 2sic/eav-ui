@@ -5,7 +5,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { classLog } from '../../../../../../../shared/logging';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { PickerItem } from '../models/picker-item.model';
 import { PickerItemButtonsComponent } from '../picker-item-buttons/picker-item-buttons';
 import { PickerPartBaseComponent } from '../picker-part-base';
@@ -23,7 +23,7 @@ import { ReorderIndexes } from './reorder-index.models';
         CdkDropList,
         CdkDrag,
         PickerItemButtonsComponent,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class PickerListComponent extends PickerPartBaseComponent {

@@ -12,7 +12,7 @@ import { FeatureNames } from '../../../features/feature-names';
 import { FeaturesService } from '../../../features/features.service';
 import { eavConstants } from '../../../shared/constants/eav.constants';
 import { MousedownStopPropagationDirective } from '../../../shared/directives/mousedown-stop-propagation.directive';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { EditForm, ItemIdentifierHeader } from '../../../shared/models/edit-form.model';
 import { ItemIdHelper } from '../../../shared/models/item-id-helper';
 import { SafeHtmlPipe } from '../../../shared/pipes/safe-html.pipe';
@@ -57,7 +57,7 @@ const logSpecs = {
     ChangeAnchorTargetDirective,
     EditControlsBuilderDirective,
     TranslateModule,
-    TippyDirective,
+    TooltipDirective,
     SafeHtmlPipe,
     MousedownStopPropagationDirective,
   ]

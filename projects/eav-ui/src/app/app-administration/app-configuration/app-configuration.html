@@ -39,7 +39,7 @@
               <!-- first row label changes with level we are at -->
               <th>{{ buttons().topRowLabel }}</th>
               <td>
-                <a [href]="buttons().systemSettings.url" mat-icon-button [tippy]="buttons().systemSettings.tooltip">
+                <a [href]="buttons().systemSettings.url" mat-icon-button [eavTooltip]="buttons().systemSettings.tooltip">
                   <mat-icon
                     matBadgeSize="small"
                     [matBadge]="buttons().systemSettings.count"
@@ -54,7 +54,7 @@
                   [href]="buttons().customSettings.url"
                   (click)="fixContentTypeIfNecessary(buttons().customSettings.url, buttons().customSettingsType, $event)"
                   mat-icon-button
-                  [tippy]="buttons().customSettings.tooltip"
+                  [eavTooltip]="buttons().customSettings.tooltip"
                 >
                   <mat-icon
                     matBadgeSize="small"
@@ -68,7 +68,7 @@
                   [href]="buttons().customSettingsFields.url"
                   (click)="fixContentTypeIfNecessary(buttons().customSettings.url, buttons().customSettingsType, $event)"
                   mat-icon-button
-                  [tippy]="buttons().customSettingsFields.tooltip"
+                  [eavTooltip]="buttons().customSettingsFields.tooltip"
                 >
                   <mat-icon
                     matBadgeSize="small"
@@ -93,7 +93,7 @@
               <tr>
                 <th>Site</th>
                 <td>
-                  <a [href]="buttons().systemSettings.url" mat-icon-button [tippy]="buttons().systemSettings.tooltip">
+                  <a [href]="buttons().systemSettings.url" mat-icon-button [eavTooltip]="buttons().systemSettings.tooltip">
                     <mat-icon
                       matBadgeSize="small"
                       [matBadge]="buttons().systemSettings.count"
@@ -107,7 +107,7 @@
                   <a
                     [href]="buttons().customSettings.url"
                     mat-icon-button
-                    [tippy]="buttons().customSettings.tooltip"
+                    [eavTooltip]="buttons().customSettings.tooltip"
                   >
                     <mat-icon
                       matBadgeSize="small"
@@ -120,7 +120,7 @@
                   <a
                     [href]="urlToConfig(eavConstants.contentTypes.customSettings)"
                     mat-icon-button
-                    [tippy]="buttons().customSettingsFields.tooltip"
+                    [eavTooltip]="buttons().customSettingsFields.tooltip"
                   >
                     <mat-icon
                       matBadgeSize="small"
@@ -139,7 +139,7 @@
               <tr>
                 <th>{{ dialogSettings.Context.App.Name }}</th>
                 <td>
-                  <a [href]="buttons().systemSettings.url" mat-icon-button [tippy]="buttons().systemSettings.tooltip">
+                  <a [href]="buttons().systemSettings.url" mat-icon-button [eavTooltip]="buttons().systemSettings.tooltip">
                     <mat-icon
                       matBadgeSize="small"
                       [matBadge]="buttons().systemSettings.count"
@@ -150,7 +150,7 @@
                   </a>
                 </td>
                 <td>
-                  <a [href]="buttons().customSettings.url" mat-icon-button [tippy]="buttons().customSettings.tooltip">
+                  <a [href]="buttons().customSettings.url" mat-icon-button [eavTooltip]="buttons().customSettings.tooltip">
                     <mat-icon
                       matBadgeSize="small"
                       [matBadge]="buttons().customSettings.count"
@@ -162,7 +162,7 @@
                   <a
                     [href]="urlToConfig(eavConstants.contentTypes.settings)"
                     mat-icon-button
-                    [tippy]="buttons().customSettingsFields.tooltip"
+                    [eavTooltip]="buttons().customSettingsFields.tooltip"
                   >
                     <mat-icon
                       matBadgeSize="small"
@@ -187,7 +187,7 @@
           [href]="urlToAnalyze(AnalyzeParts.Settings)"
           mat-button
           class="eav-button__with-icon"
-          tippy="See the result of combining all settings"
+          eavTooltip="See the result of combining all settings"
         >
           <mat-icon class="eav-icon">manage_search</mat-icon>
           <span>Analyze Combined Settings</span>
@@ -222,7 +222,7 @@
             <tr>
               <th>{{ buttons().topRowLabel }}</th>
               <td>
-                <a [href]="buttons().systemResources.url" mat-icon-button [tippy]="buttons().systemResources.tooltip">
+                <a [href]="buttons().systemResources.url" mat-icon-button [eavTooltip]="buttons().systemResources.tooltip">
                   <mat-icon
                     matBadgeSize="small"
                     [matBadge]="buttons().systemResources.count"
@@ -237,7 +237,7 @@
                   [href]="buttons().customResources.url"
                   (click)="fixContentTypeIfNecessary(buttons().customResources.url, buttons().customResourcesType, $event)"
                   mat-icon-button
-                  [tippy]="buttons().customResources.tooltip"
+                  [eavTooltip]="buttons().customResources.tooltip"
                 >
                   <mat-icon
                     matBadgeSize="small"
@@ -251,7 +251,7 @@
                   [href]="buttons().customResourcesFields.url"
                   (click)="fixContentTypeIfNecessary(buttons().customResources.url, buttons().customResourcesType, $event)"
                   mat-icon-button
-                  [tippy]="buttons().customResourcesFields.tooltip"
+                  [eavTooltip]="buttons().customResourcesFields.tooltip"
                 >
                   <mat-icon
                     matBadgeSize="small"
@@ -274,7 +274,7 @@
               <tr>
                 <th>Site</th>
                 <td>
-                  <a [href]="appSiteSystemResourcesUrl()" mat-icon-button tippy="Edit site system resources">
+                  <a [href]="appSiteSystemResourcesUrl()" mat-icon-button eavTooltip="Edit site system resources">
                     <mat-icon
                       matBadgeSize="small"
                       [matBadge]="viewModelSig()?.systemResourcesCount || null"
@@ -288,7 +288,7 @@
                   <a
                     [href]="appSiteCustomResourcesUrl()"
                     mat-icon-button
-                    tippy="Edit custom site resources"
+                    eavTooltip="Edit custom site resources"
                   >
                     <mat-icon
                       matBadgeSize="small"
@@ -301,7 +301,7 @@
                   <a
                     [href]="urlToConfig(eavConstants.contentTypes.customResources)"
                     mat-icon-button
-                    tippy="Configure fields of the custom site resources"
+                    eavTooltip="Configure fields of the custom site resources"
                   >
                     <mat-icon
                       matBadgeSize="small"
@@ -320,7 +320,7 @@
               <tr>
                 <th>{{ dialogSettings.Context.App.Name }}</th>
                 <td>
-                  <a [href]="appContentSystemResourcesUrl()" mat-icon-button tippy="Edit app system resources">
+                  <a [href]="appContentSystemResourcesUrl()" mat-icon-button eavTooltip="Edit app system resources">
                     <mat-icon
                       matBadgeSize="small"
                       [matBadge]="viewModelSig()?.systemResourcesCount || null"
@@ -331,7 +331,7 @@
                   </a>
                 </td>
                 <td>
-                  <a [href]="appContentCustomResourcesUrl()" mat-icon-button tippy="Edit custom app resources">
+                  <a [href]="appContentCustomResourcesUrl()" mat-icon-button eavTooltip="Edit custom app resources">
                     <mat-icon
                       matBadgeSize="small"
                       [matBadge]="viewModelSig()?.customResourcesCount || null"
@@ -343,7 +343,7 @@
                   <a
                     [href]="urlToConfig(eavConstants.contentTypes.resources)"
                     mat-icon-button
-                    tippy="Configure fields of the custom app resources"
+                    eavTooltip="Configure fields of the custom app resources"
                   >
                     <mat-icon
                       matBadgeSize="small"
@@ -368,7 +368,7 @@
           [href]="urlToAnalyze(AnalyzeParts.Resources)"
           mat-button
           class="eav-button__with-icon"
-          tippy="See the result of combining all resources"
+          eavTooltip="See the result of combining all resources"
         >
           <mat-icon class="eav-icon">manage_search</mat-icon>
           <span>Analyze Combined Resources</span>
@@ -380,7 +380,7 @@
       <tr>
         <th>Global</th>
         <td>
-          <button mat-icon-button (click)="openGlobalSettings()" tippy="Go to global">
+          <button mat-icon-button (click)="openGlobalSettings()" eavTooltip="Go to global">
             <mat-icon>open_in_new</mat-icon>
           </button>
         </td>
@@ -390,7 +390,7 @@
       <tr>
         <th>Site</th>
         <td>
-          <button mat-icon-button (click)="openSiteSettings()" tippy="Go to site">
+          <button mat-icon-button (click)="openSiteSettings()" eavTooltip="Go to site">
             <mat-icon>open_in_new</mat-icon>
           </button>
         </td>

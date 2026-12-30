@@ -25,7 +25,7 @@ import { defaultGridOptions } from '../../shared/constants/default-grid-options.
 import { dropdownInsertValue } from '../../shared/constants/dropdown-insert-value.constant';
 import { eavConstants } from '../../shared/constants/eav.constants';
 import { DragAndDropDirective } from '../../shared/directives/drag-and-drop.directive';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { toString } from '../../shared/helpers/file-to-base64.helper';
 import { EditForm } from '../../shared/models/edit-form.model';
 import { ItemIdHelper } from '../../shared/models/item-id-helper';
@@ -59,7 +59,7 @@ import { DataItemsComponent } from './data-items/data-items';
     RouterOutlet,
     SxcGridModule,
     DragAndDropDirective,
-    TippyDirective,
+    TooltipDirective,
     GridWithHelpComponent
   ]
 })

@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { MatRippleModule } from '@angular/material/core';
 import { AgGridActionsBaseComponent } from '../../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 
 type AnalyzeSettingsRow = {
   Path: string;
@@ -13,7 +13,7 @@ type AnalyzeSettingsRow = {
   styleUrls: ['./analyze-settings-key.scss'],
   imports: [
     MatRippleModule,
-    TippyDirective,
+    TooltipDirective,
   ],
 })
 export class AnalyzeSettingsKeyComponent

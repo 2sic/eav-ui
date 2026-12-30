@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridActionsBaseComponent } from '../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { Permission } from '../models/permission.model';
 import { PermissionsActionsParams, PermissionsActionsVerb } from './permissions-actions.models';
 
@@ -12,7 +12,7 @@ import { PermissionsActionsParams, PermissionsActionsVerb } from './permissions-
   imports: [
     MatRippleModule,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class PermissionsActionsComponent

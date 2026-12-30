@@ -5,7 +5,7 @@
         {{translationState().infoLabel ? (translationState().infoLabel | translate:{ languages:
         translationState().infoMessage }): '' }}
       </div>
-      <div tippyTranslate="LangMenu.NotTranslatable" [tippyDisabled]="!disableTranslateButtonSignal()" tippyPlacement="top">
+      <div eavTooltipTranslate="LangMenu.NotTranslatable" [eavTooltipDisabled]="!disableTranslateButtonSignal()" eavTooltipPlacement="top">
         <button mat-icon-button class="eav-translate-icon-button" [matMenuTriggerFor]="menu"
           [disabled]="disableTranslateButtonSignal()" [ngClass]="{ 'hidden': hideTranslateButton() }">
           <mat-icon class="eav-translate-icon">translate</mat-icon>

@@ -1,0 +1,38 @@
+.float-ui-container.eav-tooltip {
+  z-index: 9999;
+  pointer-events: none;
+  width: max-content;
+  max-width: min(350px, 100vw - 16px);
+  border: none;
+  border-radius: 4px;
+  box-shadow: none;
+  background: rgba(97, 97, 97, 0.9);
+  color: white;
+  font-size: 10px;
+  line-height: 1.4;
+  padding: 6px 8px;
+  white-space: pre-line;
+  word-break: break-all;
+
+  @media (max-width: 600px) {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  &.larger .ngxp__inner {
+    font-size: larger;
+  }
+
+  &.preview {
+    padding: 6px;
+    background: #333;
+  }
+
+  &:not(.with-arrow) .float-ui-arrow {
+    visibility: hidden;
+  }
+
+  .float-ui-arrow {
+    background: inherit;
+  }
+}

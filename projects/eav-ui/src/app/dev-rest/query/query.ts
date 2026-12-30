@@ -16,7 +16,7 @@ import { PipelinesService } from '../../app-administration/services';
 import { PermissionsService } from '../../permissions';
 import { eavConstants } from '../../shared/constants/eav.constants';
 import { DialogHeaderComponent } from "../../shared/dialog-header/dialog-header";
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { Context } from '../../shared/services/context';
 import { DevRestBase } from '../dev-rest-base';
 import { DevRestUrlsAndCodeComponent } from '../dev-rest-urls-and-code/dev-rest-urls-and-code';
@@ -36,7 +36,7 @@ const pathToQuery = 'app/{appname}/query/{queryname}';
   styleUrls: ['./query.scss'],
   imports: [
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
     MatIconModule,
     RouterOutlet,
     SelectorWithHelpComponent,

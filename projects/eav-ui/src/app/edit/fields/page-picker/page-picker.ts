@@ -10,7 +10,7 @@ import { transient } from '../../../../../../core';
 import { FieldValue } from '../../../../../../edit-types/src/FieldValue';
 import { PagePickerResult } from '../../../../../../edit-types/src/PagePickerResult';
 import { DialogHeaderComponent } from "../../../shared/dialog-header/dialog-header";
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { ArrayHelpers } from '../../../shared/helpers/array.helpers';
 import { QueryService } from '../../../shared/services/query.service';
 import { buildPageSearch, buildPageTree } from './page-picker.helpers';
@@ -29,7 +29,7 @@ import { PageEntity, PagePickerDialogData, PageSearchItem, PageTreeItem } from '
     MatIconModule,
     MatDialogActions,
     TranslateModule,
-    TippyDirective,
+    TooltipDirective,
     DialogHeaderComponent,
 ]
 })

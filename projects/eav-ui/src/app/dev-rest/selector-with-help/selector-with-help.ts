@@ -6,7 +6,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { MatSelectModule } from '@angular/material/select';
 import { HelpPopupComponent } from '..';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { HelpPopupData } from '../help-popup/help-popup.models';
 import { Scenario } from '../scenarios';
 
@@ -19,7 +19,7 @@ import { Scenario } from '../scenarios';
         MatSelectModule,
         MatOptionModule,
         MatButtonModule,
-        TippyDirective,
+        TooltipDirective,
         MatIconModule,
     ]
 })

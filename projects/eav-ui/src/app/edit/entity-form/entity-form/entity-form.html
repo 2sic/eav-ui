@@ -21,8 +21,8 @@
         mat-icon-button
         class="eav-note {{ noteProps().triggerClass }}"
         [disabled]="readOnly()"
-        [tippyTranslate]="noteProps().tooltip"
-        [tippyDisabled]="readOnly()"
+        [eavTooltipTranslate]="noteProps().tooltip"
+        [eavTooltipDisabled]="readOnly()"
         [disableRipple]="noteProps().itemNotSaved"
         (pointerenter)="noteProps().note ? toggleNote($event) : null"
         (pointerleave)="noteProps().note ? toggleNote($event) : null"
@@ -63,22 +63,22 @@
         (change)="toggleSlotIsEmpty()"
         [checked]="!ctSettings().slotIsEmpty"
         [disabled]="readOnly() || languages().current !== languages().primary"
-        [tippyTranslate]="!ctSettings().slotIsEmpty ? 'ItemCard.SlotUsedTrue' : 'ItemCard.SlotUsedFalse'"
-        [tippyDisabled]="readOnly() || languages().current !== languages().primary"
+        [eavTooltipTranslate]="!ctSettings().slotIsEmpty ? 'ItemCard.SlotUsedTrue' : 'ItemCard.SlotUsedFalse'"
+        [eavTooltipDisabled]="readOnly() || languages().current !== languages().primary"
       >
       </mat-slide-toggle>
     }
 
     <!-- Metadata-For Information -->
     @if (ctSettings().showMdFor && itemForTooltip()) {
-      <div class="icon-box" [tippy]="itemForTooltip()">
+      <div class="icon-box" [eavTooltip]="itemForTooltip()">
         <mat-icon>local_offer</mat-icon>
       </div>
     }
 
     <!-- History Button -->
     @if (formConfig.config.enableHistory) {
-      <button type="button" mat-icon-button tippyTranslate="Form.Buttons.History.Tip" [disabled]="readOnly()" (click)="openHistory()">
+      <button type="button" mat-icon-button eavTooltipTranslate="Form.Buttons.History.Tip" [disabled]="readOnly()" (click)="openHistory()">
         <mat-icon>history</mat-icon>
       </button>
     }

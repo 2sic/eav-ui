@@ -15,7 +15,7 @@ import { FeatureInfoBoxComponent } from '../../features/feature-info-box/feature
 import { FeatureNames } from '../../features/feature-names';
 import { FeaturesService } from '../../features/features.service';
 import { FieldHintComponent } from '../../shared/components/field-hint/field-hint';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { EavWindow } from '../../shared/models/eav-window.model';
 import { DialogInNewWindowService } from '../../shared/routing/dialog-in-new-window.service';
 import { DialogRoutingService } from '../../shared/routing/dialog-routing.service';
@@ -41,7 +41,7 @@ declare const window: EavWindow;
     RouterOutlet,
     FeatureInfoBoxComponent,
     FieldHintComponent,
-    TippyDirective,
+    TooltipDirective,
     DocsLinkHelper,
   ]
 })

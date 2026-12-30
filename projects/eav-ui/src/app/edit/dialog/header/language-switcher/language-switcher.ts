@@ -7,7 +7,7 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { UserLanguageService } from 'projects/eav-ui/src/app/shared/services/user-language.service';
 import { transient } from '../../../../../../../core/transient';
 import { classLog } from '../../../../../../../shared/logging';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { FormConfigService } from '../../../form/form-config.service';
 import { FormLanguageService } from '../../../form/form-language.service';
 import { Language } from '../../../form/form-languages.model';
@@ -25,7 +25,7 @@ import { ShowShadowsHelper } from './show-shadows.helper';
   imports: [
     MatButtonModule,
     MatIcon,
-    TippyDirective,
+    TooltipDirective,
     TranslateModule,
   ]
 })

@@ -4,7 +4,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { classLog } from '../../../../../../../shared/logging';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { computedObj } from '../../../../shared/signals/signal.utilities';
 import { FieldHelperTextComponent } from '../../help-text/field-help-text';
 import { PickerCheckboxesComponent } from '../picker-checkboxes/picker-checkboxes';
@@ -25,7 +25,7 @@ import { PickerTextComponent } from '../picker-text/picker-text';
         MatButtonModule,
         MatMenuModule,
         MatIconModule,
-        TippyDirective,
+        TooltipDirective,
         PickerPillsComponent,
         PickerTextToggleComponent,
         PickerSearchComponent,

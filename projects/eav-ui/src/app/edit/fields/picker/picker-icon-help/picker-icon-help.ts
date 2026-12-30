@@ -1,13 +1,13 @@
 import { Component, input } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { ClickStopPropagationDirective } from '../../../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 
 @Component({
     selector: 'app-picker-help',
     imports: [
         MatIconModule,
-        TippyDirective,
+        TooltipDirective,
         ClickStopPropagationDirective,
     ],
     templateUrl: './picker-icon-help.html'

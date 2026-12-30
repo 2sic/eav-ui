@@ -3,7 +3,7 @@ import { MatCheckbox } from '@angular/material/checkbox';
 import { MatRippleModule } from '@angular/material/core';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { FeatureNames } from '../../../../features/feature-names';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { PickerInlineBaseComponent } from '../picker-inline/picker-inline-base';
 import { PickerInlineHeaderComponent } from '../picker-inline/picker-inline-header';
 import { PickerPreviewLabelComponent } from '../picker-item-label/picker-item-label';
@@ -16,7 +16,7 @@ import { PickerPreviewLabelComponent } from '../picker-item-label/picker-item-la
         MatFormFieldModule,
         MatRippleModule,
         MatCheckbox,
-        TippyDirective,
+        TooltipDirective,
         PickerInlineHeaderComponent,
         PickerPreviewLabelComponent,
     ]

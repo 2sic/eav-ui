@@ -3,7 +3,7 @@ import { MatBadgeModule } from '@angular/material/badge';
 import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridActionsBaseComponent } from '../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { ContentType } from '../../models/content-type.model';
 
 @Component({
@@ -13,7 +13,7 @@ import { ContentType } from '../../models/content-type.model';
     MatRippleModule,
     MatIconModule,
     MatBadgeModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class DataFieldsComponent extends AgGridActionsBaseComponent<ContentType, 'openFields'> {

@@ -23,7 +23,7 @@ import { FieldValue } from 'projects/edit-types/src/FieldValue';
 import { merge, startWith } from 'rxjs';
 import { FieldSettings } from '../../../../../../../edit-types/src/FieldSettings';
 import { classLog } from '../../../../../../../shared/logging';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { InputTypeCatalog } from '../../../../shared/fields/input-type-catalog';
 import { MatDayjsModule } from '../../../shared/date-adapters/date-adapter-api';
 import { FieldMetadata } from '../../field-metadata.decorator';
@@ -62,7 +62,7 @@ const logSpecs = {
     MatInputModule,
     FieldHelperTextComponent,
     MatDayjsModule,
-    TippyDirective,
+    TooltipDirective,
     MatDatepickerModule,
     MatTimepickerModule,
     MyMatTimepickerInput

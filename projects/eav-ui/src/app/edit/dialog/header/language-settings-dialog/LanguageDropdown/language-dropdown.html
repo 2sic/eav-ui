@@ -1,4 +1,4 @@
-<mat-form-field [tippy]="tooltip | translate" appearance="fill" color="accent">
+<mat-form-field [eavTooltip]="tooltip | translate" appearance="fill" color="accent">
   <mat-label>
     {{ label | translate }}
     {{ userLanguageSvc.isForced(optionType) ? '(disabled)' : '' }}

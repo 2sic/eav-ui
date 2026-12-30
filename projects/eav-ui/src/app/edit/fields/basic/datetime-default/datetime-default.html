@@ -30,7 +30,7 @@
     (change)="handleDateTimeInput($event)"
   />
   <mat-datepicker #datepicker xPosition="end" />
-  <mat-datepicker-toggle [for]="datepicker" matSuffix tippyTranslate="Fields.DateTime.OpenCalender" />
+  <mat-datepicker-toggle [for]="datepicker" matSuffix eavTooltipTranslate="Fields.DateTime.OpenCalender" />
 
   <!-- Material TimePicker -->
   <!-- Toggle for Dropdown -->
@@ -50,7 +50,7 @@
         (input)="updateTime($event)"
       />
       <mat-timepicker #timepicker [options]="timePickerOptions()" />
-      <mat-timepicker-toggle [disabled]="ui().disabled" [for]="timepicker" tippyTranslate="Fields.DateTime.OpenTime" />
+      <mat-timepicker-toggle [disabled]="ui().disabled" [for]="timepicker" eavTooltipTranslate="Fields.DateTime.OpenTime" />
     </ng-container>
   }
 </mat-form-field>

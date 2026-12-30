@@ -14,7 +14,7 @@
           <p>
             @if (header()[0]?.Type) {
               <span>{{ header()[0]?.Title }}</span>
-              <button mat-icon-button tippy="Edit header" (click)="editHeader()">
+              <button mat-icon-button eavTooltip="Edit header" (click)="editHeader()">
                 <mat-icon>edit</mat-icon>
               </button>
             } @else {
@@ -37,8 +37,8 @@
           @for (item of items(); track item.Index + '+' + item.Id) {
             <div class="eav-dnd-item" cdkDrag>
               <div class="eav-dnd-item__title">
-                <mat-icon class="eav-dnd-item__title-icon" tippy="Drag to reorder the list">drag_handle</mat-icon>
-                <span class="eav-dnd-item__title-text" [tippy]="toPlainText(item.Title) + ' (' + item.Id + ')'">
+                <mat-icon class="eav-dnd-item__title-icon" eavTooltip="Drag to reorder the list">drag_handle</mat-icon>
+                <span class="eav-dnd-item__title-text" [eavTooltip]="toPlainText(item.Title) + ' (' + item.Id + ')'">
                   {{ toPlainText(item.Title) }} ({{ item.Id }})
                 </span>
               </div>
@@ -46,7 +46,7 @@
                 <!-- most buttons should only exist if it has a real ID, except for remove - which should also remove null-entries -->
                 <button
                   mat-icon-button
-                  tippyTranslate="Fields.Picker.AddExistingItem"
+                  eavTooltipTranslate="Fields.Picker.AddExistingItem"
                   appMousedownStopPropagation
                   [disabled]="item.Id === 0"
                   (click)="addFromExisting(item.Index)"
@@ -55,7 +55,7 @@
                 </button>
                 <button
                   mat-icon-button
-                  tippyTranslate="Fields.Picker.AddItemBelow"
+                  eavTooltipTranslate="Fields.Picker.AddItemBelow"
                   appMousedownStopPropagation
                   [disabled]="item.Id === 0 || reordered()"
                   (click)="addBelow(item.Index)"
@@ -64,7 +64,7 @@
                 </button>
                 <button
                   mat-icon-button
-                  tippyTranslate="Fields.Picker.Remove"
+                  eavTooltipTranslate="Fields.Picker.Remove"
                   appMousedownStopPropagation
                   [disabled]="reordered()"
                   (click)="remove(item)"
@@ -73,7 +73,7 @@
                 </button>
                 <button
                   mat-icon-button
-                  tippyTranslate="Fields.Picker.Edit"
+                  eavTooltipTranslate="Fields.Picker.Edit"
                   appMousedownStopPropagation
                   [disabled]="item.Id === 0"
                   (click)="editItem(item.Id)"

@@ -19,7 +19,7 @@
     </div>
     <div>
       <!-- Add new Export Config -->
-      <button matFab mat-elevation-z24 class="grid-fab" tippy="Add item" (click)="editItem(null)">
+      <button matFab mat-elevation-z24 class="grid-fab" eavTooltip="Add item" (click)="editItem(null)">
         <mat-icon>add</mat-icon>
       </button>
     </div>
@@ -48,7 +48,7 @@
     <button
       class="select-btn"
       mat-raised-button
-      tippy="Open file browser"
+      eavTooltip="Open file browser"
       [disabled]="uploading() || !dataExportImportBundles()"
       (click)="fileInput.click()"
     >
@@ -90,7 +90,7 @@
       style="margin-top: 16px"
       mat-button
       class="eav-button__with-icon"
-      tippy="Import File"
+      eavTooltip="Import File"
       [disabled]="!files().length || uploading() || !!result()"
       (click)="upload()"
     >

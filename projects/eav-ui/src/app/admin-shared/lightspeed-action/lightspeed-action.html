@@ -1,12 +1,12 @@
 @if (!lightSpeedEnabled()) {
-  <div class="eav-grid-action-button disabled" tippy="Lightspeed is disabled" (click)="openLightspeedFeatureInfo()">
+  <div class="eav-grid-action-button disabled" eavTooltip="Lightspeed is disabled" (click)="openLightspeedFeatureInfo()">
     <mat-icon matBadgeSize="small" matBadgeIcon="diamond" matBadgePosition="below after" aria-hidden="false"> bolt </mat-icon>
   </div>
 } @else {
   <div
     class="eav-grid-action-button {{ appHasLightSpeed ? '' : 'disabled' }}"
     matRipple
-    [tippy]="appHasLightSpeed ? lightSpeed().Title : 'Not yet configured for LightSpeed'"
+    [eavTooltip]="appHasLightSpeed ? lightSpeed().Title : 'Not yet configured for LightSpeed'"
   >
     @if (appLightSpeedEnabled) {
       <a class="default-link" [href]="params().lightSpeedLink(lightSpeedOwner())">

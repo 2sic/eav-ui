@@ -3,7 +3,7 @@ export interface NavItem {
   name: string;
   path: string;
   icon: string;
-  tippy: string;
+  eavTooltip: string;
   child?: NavItem[];
 
   /**

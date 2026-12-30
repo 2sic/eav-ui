@@ -21,7 +21,7 @@ import { dropdownInsertValue } from '../../shared/constants/dropdown-insert-valu
 import { eavConstants, MetadataKeyTypes, ScopeOption } from '../../shared/constants/eav.constants';
 import { DialogHeaderComponent } from "../../shared/dialog-header/dialog-header";
 import { ClickStopPropagationDirective } from '../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { SaveCloseButtonFabComponent } from '../../shared/modules/save-close-button-fab/save-close-button-fab';
 import { mapUntilObjChanged } from '../../shared/rxJs/mapUntilChanged';
 import { RxHelpers } from '../../shared/rxJs/rx.helpers';
@@ -51,7 +51,7 @@ import { metadataKeyValidator } from './metadata-key.validator';
     AsyncPipe,
     FieldHintComponent,
     ClickStopPropagationDirective,
-    TippyDirective,
+    TooltipDirective,
     SaveCloseButtonFabComponent,
     DialogHeaderComponent
 ]

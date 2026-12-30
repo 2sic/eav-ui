@@ -7,7 +7,7 @@ import { transient } from 'projects/core';
 import { FeatureNames } from 'projects/eav-ui/src/app/features/feature-names';
 import { FeaturesService } from 'projects/eav-ui/src/app/features/features.service';
 import { AgGridActionsBaseComponent } from 'projects/eav-ui/src/app/shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from 'projects/eav-ui/src/app/shared/directives/tippy.directive';
+import { TooltipDirective } from 'projects/eav-ui/src/app/shared/directives/tooltip.directive';
 import { DataBundlesType } from './data-bundles-actions.models';
 
 type DataBundleRow = {
@@ -26,7 +26,7 @@ type DataBundleRow = {
     MatRippleModule,
     MatIconModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
     NgClass,
   ]
 })

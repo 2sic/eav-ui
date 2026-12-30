@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridCellRendererBaseComponent } from '../../shared/ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { calculateTypeIcon } from '../content-type-fields.helpers';
 
 @Component({
@@ -9,7 +9,7 @@ import { calculateTypeIcon } from '../content-type-fields.helpers';
   templateUrl: './content-type-fields-type.html',
   imports: [
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class ContentTypeFieldsTypeComponent

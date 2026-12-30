@@ -1,15 +1,15 @@
 <mat-card appearance="raised" class="mat-elevation-z4" [ngClass]="{ 'debug-enabled': preferences().tab != null }">
   
   <div class="debug-buttons-container">
-    <button mat-button tippy="Show Data JSON" (click)="toggleDialog(DebugTypes.Data)">
+    <button mat-button eavTooltip="Show Data JSON" (click)="toggleDialog(DebugTypes.Data)">
       <mat-icon>offline_bolt</mat-icon>
       <span>Data</span>
     </button>
-    <button mat-button tippy="Show Formula Designer" (click)="toggleDialog(DebugTypes.Formulas)">
+    <button mat-button eavTooltip="Show Formula Designer" (click)="toggleDialog(DebugTypes.Formulas)">
       <mat-icon>functions</mat-icon>
       <span>Formulas</span>
     </button>
-    <button mat-button tippy="Show Logs" (click)="toggleDialog(DebugTypes.Logs)">
+    <button mat-button eavTooltip="Show Logs" (click)="toggleDialog(DebugTypes.Logs)">
       <mat-icon>speed</mat-icon>
       <span>Logs</span>
     </button>
@@ -19,16 +19,16 @@
     <!-- Special expand button when footer is open -->
     @if (preferences().tab != null)
     {
-      <button mat-icon-button tippy="close" (click)="closeDialog()">
+      <button mat-icon-button eavTooltip="close" (click)="closeDialog()">
         <mat-icon>close</mat-icon>
       </button>
-      <button mat-icon-button [tippy]="preferences().expanded ? 'shrink' : 'expand'" (click)="toggleSize()">
+      <button mat-icon-button [eavTooltip]="preferences().expanded ? 'shrink' : 'expand'" (click)="toggleSize()">
         <mat-icon>{{ preferences().expanded ? 'unfold_less' : 'expand' }}</mat-icon>
       </button>
     }
     @else
     {
-      <button mat-icon-button [tippy]="'Developer tools are only visible to developers. ' + pinResource('status')" (click)="prefManager.toggle('pinned')">
+      <button mat-icon-button [eavTooltip]="'Developer tools are only visible to developers. ' + pinResource('status')" (click)="prefManager.toggle('pinned')">
         <mat-icon>{{ pinResource('icon') }}</mat-icon>
       </button>
     }

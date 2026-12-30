@@ -3,7 +3,7 @@ import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { AgGridActionsBaseComponent } from '../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { ContentItem } from '../models/content-item.model';
 
 export type ContentItemsActionVerb = 'clone' | 'export' | 'delete';
@@ -15,7 +15,7 @@ export type ContentItemsActionVerb = 'clone' | 'export' | 'delete';
     MatRippleModule,
     MatIconModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class ContentItemsActionsComponent

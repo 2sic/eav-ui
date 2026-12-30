@@ -16,20 +16,20 @@
     }
     <!--  Type SVG Icon -->
     @case ("svg") {
-      <img [ngxTippy]="tippyTemplate" class="image-preview" [src]="item().previewValue" [alt]="item().value" />
-      <!-- Tippy to Show Big Image -->
-      <div #tippyTemplate class="tippy-custom">
-        <img class="image-tippy" [src]="item().previewValue" [alt]="item().value" />
-      </div>
+      <img [eavTooltip]="previewTemplate" eavTooltipPlacement="top" [eavTooltipArrow]="true" class="image-preview" [src]="item().previewValue" [alt]="item().value" />
+      <!-- Large image preview -->
+      <ng-template #previewTemplate>
+        <img class="image-large" [src]="item().previewValue" [alt]="item().value" />
+      </ng-template>
     }
     <!-- Type Image -->
     @case ("image") {
       <!-- Small Image Preview -->
-      <img [ngxTippy]="tippyTemplate" class="image-preview" [src]="imageResize(item().previewValue, 24, 24)" [alt]="item().value" />
-      <!-- Tippy to Show Big Image -->
-      <div #tippyTemplate class="tippy-custom">
-        <img class="image-tippy" [src]="imageResize(item().previewValue, 140, 140)" [alt]="item().value" />
-      </div>
+      <img [eavTooltip]="previewTemplate" eavTooltipPlacement="top" [eavTooltipArrow]="true" class="image-preview" [src]="imageResize(item().previewValue, 24, 24)" [alt]="item().value" />
+      <!-- Large image preview -->
+      <ng-template #previewTemplate>
+        <img class="image-large" [src]="imageResize(item().previewValue, 140, 140)" [alt]="item().value" />
+      </ng-template>
     }
   }
 }

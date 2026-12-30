@@ -45,11 +45,11 @@
         <input matInput type="text" formControlName="contentType" required>
         }
         <div matTextSuffix>
-          <button mat-icon-button type="button" [ngClass]="{ 'active': guidedContentType }" tippy="Pick existing value"
+          <button mat-icon-button type="button" [ngClass]="{ 'active': guidedContentType }" eavTooltip="Pick existing value"
             (click)="toggleGuidedContentType(true)">
             <mat-icon>search</mat-icon>
           </button>
-          <button mat-icon-button type="button" [ngClass]="{ 'active': !guidedContentType }" tippy="Manual entry"
+          <button mat-icon-button type="button" [ngClass]="{ 'active': !guidedContentType }" eavTooltip="Manual entry"
             (click)="toggleGuidedContentType(false)">
             <mat-icon>text_fields</mat-icon>
           </button>

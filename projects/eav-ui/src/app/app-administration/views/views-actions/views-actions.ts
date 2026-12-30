@@ -8,7 +8,7 @@ import { MatMenuModule } from '@angular/material/menu';
 import { LightSpeedActions } from "../../../admin-shared/lightspeed-action/lightspeed-action";
 import { AgGridActionsBaseComponent } from '../../../shared/ag-grid/ag-grid-actions-base';
 import { AgGridActionsDoAndUrlTo } from '../../../shared/ag-grid/ag-grid-actions-signatures';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { View } from '../../models/view.model';
 
 const doVerbs = ['openCode', 'openPermissions', 'exportView', 'deleteView', 'cloneView', 'openMetadata'] as const;
@@ -23,7 +23,7 @@ const urlToVerbs = ['openMetadata', 'cloneView', 'openPermissions'] as const;
     MatIconModule,
     MatBadgeModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
     LightSpeedActions,
     CommonModule
   ]

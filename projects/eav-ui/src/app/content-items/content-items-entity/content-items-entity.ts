@@ -1,13 +1,13 @@
 import { Component } from '@angular/core';
 import { AgGridCellRendererBaseComponent } from '../../shared/ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { ExtendedColDef } from '../models/extended-col-def.model';
 
 @Component({
   selector: 'app-content-items-entity',
   templateUrl: './content-items-entity.html',
   styleUrls: ['./content-items-entity.scss'],
-  imports: [TippyDirective]
+  imports: [TooltipDirective]
 })
 export class ContentItemsEntityComponent
   extends AgGridCellRendererBaseComponent<unknown, string[]> {

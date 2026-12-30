@@ -4,7 +4,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { ContentItem } from 'projects/eav-ui/src/app/content-items/models/content-item.model';
 import { AgGridActionsBaseComponent } from 'projects/eav-ui/src/app/shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from 'projects/eav-ui/src/app/shared/directives/tippy.directive';
+import { TooltipDirective } from 'projects/eav-ui/src/app/shared/directives/tooltip.directive';
 import { DataBundlesDetailActionsParams, DataBundlesType } from './data-bundles-detail-actions.models';
 
 @Component({
@@ -14,7 +14,7 @@ import { DataBundlesDetailActionsParams, DataBundlesType } from './data-bundles-
     MatRippleModule,
     MatIconModule,
     MatMenuModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class DataBundlesDetailActionsComponent

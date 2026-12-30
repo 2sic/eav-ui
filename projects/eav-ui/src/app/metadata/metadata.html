@@ -38,7 +38,7 @@
 
     <mat-dialog-actions align="end">
       @if (recommendations()?.length === 0) {
-        <button matFab mat-elevation-z24 class="grid-fab" tippy="Create a new metadata for this item" (click)="createMetadata()">
+        <button matFab mat-elevation-z24 class="grid-fab" eavTooltip="Create a new metadata for this item" (click)="createMetadata()">
           <mat-icon>add</mat-icon>
         </button>
       } 

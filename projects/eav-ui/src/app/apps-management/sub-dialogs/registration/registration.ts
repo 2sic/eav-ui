@@ -8,7 +8,7 @@ import { MatSnackBar } from '@angular/material/snack-bar';
 import { transient } from '../../../../../../core';
 import { FileUploadDialogComponent, FileUploadDialogData } from '../../../shared/components/file-upload-dialog';
 import { DialogHeaderComponent } from "../../../shared/dialog-header/dialog-header";
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { SafeHtmlPipe } from '../../../shared/pipes/safe-html.pipe';
 import { ClipboardService } from '../../../shared/services/clipboard.service';
 import { SystemInfoSet } from '../../models/system-info.model';
@@ -23,7 +23,7 @@ import { ZoneService } from '../../services/zone.service';
     MatCardModule,
     MatIconModule,
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
     SafeHtmlPipe,
     DialogHeaderComponent
 ]

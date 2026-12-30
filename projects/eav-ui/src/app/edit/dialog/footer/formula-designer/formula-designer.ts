@@ -18,7 +18,7 @@ import { transient } from '../../../../../../../core/transient';
 import { classLog } from '../../../../../../../shared/logging';
 import { MonacoEditorComponent } from '../../../../monaco-editor/monaco-editor';
 import { eavConstants } from '../../../../shared/constants/eav.constants';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { ClipboardService } from '../../../../shared/services/clipboard.service';
 import { EntityEditService } from '../../../../shared/services/entity-edit.service';
 import { FormConfigService } from '../../../form/form-config.service';
@@ -49,7 +49,7 @@ import { SnippetLabelSizePipe } from './snippet-label-size.pipe';
         MatMenuModule,
         JsonPipe,
         SnippetLabelSizePipe,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class FormulaDesignerComponent implements OnInit, OnDestroy {

@@ -35,7 +35,7 @@
           <p>{{ code.description }}</p>
           <div class="code-example">
             <pre class="code-example__text">{{ code.code }}</pre>
-            <button mat-icon-button class="code-example__copy" tippy="Copy to clipboard" (click)="clipboard.copyToClipboard(code.code)">
+            <button mat-icon-button class="code-example__copy" eavTooltip="Copy to clipboard" (click)="clipboard.copyToClipboard(code.code)">
               <mat-icon>content_copy</mat-icon>
             </button>
           </div>

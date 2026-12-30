@@ -14,7 +14,7 @@ import { classLog } from '../../../../../../../shared/logging';
 import { SourceService } from '../../../../code-editor/services/source.service';
 import { CreateFileDialogComponent } from '../../../../create-file-dialog/create-file-dialog';
 import { CreateFileDialogData, CreateFileDialogResult } from '../../../../create-file-dialog/create-file-dialog.models';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { InputTypeCatalog } from '../../../../shared/fields/input-type-catalog';
 import { FieldMask } from '../../../shared/helpers';
 import { FieldMetadata } from '../../field-metadata.decorator';
@@ -37,7 +37,7 @@ import { templateTypes } from './string-template-picker.constants';
         MatIconModule,
         FieldHelperTextComponent,
         TranslateModule,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 @FieldMetadata({ ...WrappersLocalizationOnly })

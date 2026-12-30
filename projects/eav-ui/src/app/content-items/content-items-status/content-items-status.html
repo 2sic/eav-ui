@@ -1,5 +1,5 @@
 <div class="actions-component">
-  <div class="eav-grid-action-button icon" [tippy]="value.published ? 'Published' : 'Not published'">
+  <div class="eav-grid-action-button icon" [eavTooltip]="value.published ? 'Published' : 'Not published'">
     <mat-icon>{{ value.published ? 'visibility' : 'visibility_off' }}</mat-icon>
   </div>
 
@@ -7,7 +7,7 @@
     <a
       class="eav-grid-action-button default-link highlight"
       matRipple
-      [tippy]="metadataTooltip"
+      [eavTooltip]="metadataTooltip"
       [href]="params.urlTo('openMetadata', item)"
       [ngClass]="{ 'hide-until-row-hover': !metadataCount && !value.metadata }"
     >

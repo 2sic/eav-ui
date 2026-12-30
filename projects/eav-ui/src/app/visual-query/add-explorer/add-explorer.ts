@@ -3,7 +3,7 @@ import { Component, computed, signal } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { MatSlideToggleChange, MatSlideToggleModule } from '@angular/material/slide-toggle';
 import { eavConstants } from '../../shared/constants/eav.constants';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { ArrayHelpers } from '../../shared/helpers/array.helpers';
 import { DataSourceInstance } from '../models/data-source-instance.model';
 import { guiTypes } from '../plumb-editor/plumb-editor.helpers';
@@ -18,7 +18,7 @@ import { filterAndSortDataSources } from './add-explorer.helpers';
         MatSlideToggleModule,
         MatIconModule,
         KeyValuePipe,
-        TippyDirective,
+        TooltipDirective,
     ]
 })
 export class AddExplorerComponent {

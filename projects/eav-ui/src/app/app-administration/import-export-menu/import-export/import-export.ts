@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { Router, RouterModule } from '@angular/router';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 
 @Component({
   selector: 'app-import-export',
@@ -10,7 +10,7 @@ import { TippyDirective } from '../../../shared/directives/tippy.directive';
     RouterModule,
     MatIconModule,
     MatButtonModule,
-    TippyDirective
+    TooltipDirective
   ],
   templateUrl: './import-export.html',
   styleUrl: './import-export.scss'

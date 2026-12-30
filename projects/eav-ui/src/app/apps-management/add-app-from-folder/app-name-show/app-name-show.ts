@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridCellRendererBaseComponent } from '../../../shared/ag-grid/ag-grid-cell-renderer-base';
 import { IdFieldParams } from '../../../shared/components/id-field/id-field.models';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { PendingApp } from '../../models/app.model';
 
 @Component({
@@ -11,7 +11,7 @@ import { PendingApp } from '../../models/app.model';
   styleUrls: ['./app-name-show.scss'],
   imports: [
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 

@@ -5,20 +5,20 @@
   <div #rightShadow class="scrollable__overlay--right-shadow"></div>
 
   <!-- Scrolling area when lots of languages -->
-  <div #scrollable class="scrollable lang-switch" tippyTranslate="Message.CantSwitchLanguage" [tippyDisabled]="!disabled()">
+  <div #scrollable class="scrollable lang-switch" eavTooltipTranslate="Message.CantSwitchLanguage" [eavTooltipDisabled]="!disabled()">
     @for (langButton of buttons; track langButton) {
       <!-- Current Button is a bit different, not clickable, but has language settings on hover -->
       @if (current() === langButton.nameId) {
         <button mat-flat-button
           class="lang-switch__button hover-area"
           color="accent"
-          [tippy]="langButton.culture"
-          [tippyDisabled]="disabled()"
+          [eavTooltip]="langButton.culture"
+          [eavTooltipDisabled]="disabled()"
         >
           {{ langButton.label }}
           <!-- manually switch with true/false | so it doesn't show inside the UI (WIP) -->
           @if (userLanguageSvc.userConfigurable()) {
-            <mat-icon iconPositionEnd class="hover-only" [tippy]="'LanguageSettings.Title' | translate" (click)="languageSettings()">settings</mat-icon>
+            <mat-icon iconPositionEnd class="hover-only" [eavTooltip]="'LanguageSettings.Title' | translate" (click)="languageSettings()">settings</mat-icon>
           }
         </button>
       }
@@ -28,8 +28,8 @@
           color="white"
           (mousedown)="lngButtonMouseDown($event)"
           (click)="lngButtonClick($event, langButton)"
-          [tippy]="langButton.culture"
-          [tippyDisabled]="disabled()"
+          [eavTooltip]="langButton.culture"
+          [eavTooltipDisabled]="disabled()"
         >
           {{ langButton.label }}
         </button>

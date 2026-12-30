@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { MatRippleModule } from '@angular/material/core';
 import { MatIconModule } from '@angular/material/icon';
 import { AgGridActionsBaseComponent } from '../../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 
 @Component({
   selector: 'app-views-usage-id',
@@ -11,7 +11,7 @@ import { TippyDirective } from '../../../../shared/directives/tippy.directive';
   imports: [
     MatRippleModule,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ],
 })
 export class ViewsUsageIdComponent extends AgGridActionsBaseComponent<ViewsUsageIdRow, ViewsUsageIdActions> {

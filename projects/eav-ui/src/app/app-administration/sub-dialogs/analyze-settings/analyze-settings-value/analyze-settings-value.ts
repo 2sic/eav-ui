@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { MatRippleModule } from '@angular/material/core';
 import { AgGridActionsBaseComponent } from '../../../../shared/ag-grid/ag-grid-actions-base';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 
 type AnalyzeSettingsRow = {
   _value: string;
@@ -11,7 +11,7 @@ type AnalyzeSettingsRow = {
   selector: 'app-analyze-settings-value',
   templateUrl: './analyze-settings-value.html',
   styleUrls: ['./analyze-settings-value.scss'],
-  imports: [MatRippleModule, TippyDirective],
+  imports: [MatRippleModule, TooltipDirective],
 })
 export class AnalyzeSettingsValueComponent
   extends AgGridActionsBaseComponent<AnalyzeSettingsRow, 'copy'> {

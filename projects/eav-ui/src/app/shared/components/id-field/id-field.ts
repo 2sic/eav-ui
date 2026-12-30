@@ -3,7 +3,7 @@ import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { AgGridCellRendererBaseComponent } from '../../ag-grid/ag-grid-cell-renderer-base';
-import { TippyDirective } from '../../directives/tippy.directive';
+import { TooltipDirective } from '../../directives/tooltip.directive';
 import { copyToClipboard } from '../../helpers/copy-to-clipboard.helper';
 import { IdFieldParams } from './id-field.models';
 
@@ -14,7 +14,7 @@ import { IdFieldParams } from './id-field.models';
   imports: [
     NgClass,
     MatIconModule,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class IdFieldComponent

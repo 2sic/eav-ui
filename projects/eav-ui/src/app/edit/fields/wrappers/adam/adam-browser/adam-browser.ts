@@ -17,7 +17,7 @@ import { FeaturesService } from '../../../../../features/features.service';
 import { openFeatureDialog } from '../../../../../features/shared/feature-component-base';
 import { eavConstants } from '../../../../../shared/constants/eav.constants';
 import { ClickStopPropagationDirective } from '../../../../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../../shared/directives/tooltip.directive';
 import { EditForm } from '../../../../../shared/models/edit-form.model';
 import { DialogRoutingService } from '../../../../../shared/routing/dialog-routing.service';
 import { computedObj, signalObj } from '../../../../../shared/signals/signal.utilities';
@@ -69,7 +69,7 @@ const logSpecs = {
     MatBadgeModule,
     TranslateModule,
     ClickStopPropagationDirective,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class AdamBrowserComponent implements OnInit {

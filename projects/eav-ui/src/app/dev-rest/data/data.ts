@@ -13,7 +13,7 @@ import { transient } from '../../../../../core';
 import { EntityLightIdentifier } from '../../../../../edit-types/src/EntityLight';
 import { ContentTypesService } from '../../app-administration/services';
 import { PermissionsService } from '../../permissions';
-import { TippyDirective } from '../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../shared/directives/tooltip.directive';
 import { Context } from '../../shared/services/context';
 import { EntityService } from '../../shared/services/entity.service';
 import { DevRestBase } from '../dev-rest-base';
@@ -38,7 +38,7 @@ const pathToContent = 'app/{appname}/data/{typename}';
   preserveWhitespaces: true,
   imports: [
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
     MatIconModule,
     RouterOutlet,
     SelectorWithHelpComponent,

@@ -4,7 +4,7 @@ import { MatSlideToggleModule } from '@angular/material/slide-toggle';
 import { Feature } from '../../../features/models/feature.model';
 import { AgGridCellRendererBaseComponent } from '../../../shared/ag-grid/ag-grid-cell-renderer-base';
 import { IdFieldParams } from '../../../shared/components/id-field/id-field.models';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { FeaturesStatusParams } from './features-status.models';
 
 @Component({
@@ -14,7 +14,7 @@ import { FeaturesStatusParams } from './features-status.models';
   imports: [
     MatSlideToggleModule,
     NgClass,
-    TippyDirective,
+    TooltipDirective,
   ]
 })
 export class FeaturesStatusComponent

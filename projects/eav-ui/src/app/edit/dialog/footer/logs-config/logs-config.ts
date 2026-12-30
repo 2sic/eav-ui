@@ -10,7 +10,7 @@ import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { LogManager } from '../../../../../../../shared/logging/log-manager';
-import { TippyDirective } from '../../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../../shared/directives/tooltip.directive';
 import { LoggingService, LogSeverities } from '../../../shared/services/logging.service';
 import { ConfigEditorDialogComponent } from './config-editor-dialog/config-editor-dialog';
 import { SpecsEditorDialogComponent } from './specs-editor-dialog/specs-editor-dialog';
@@ -23,7 +23,7 @@ import { SpecsEditorDialogComponent } from './specs-editor-dialog/specs-editor-d
     CommonModule,
     MatIconModule,
     MatButtonModule,
-    TippyDirective,
+    TooltipDirective,
     MatFormFieldModule,
     MatSelectModule,
     MatOptionModule,

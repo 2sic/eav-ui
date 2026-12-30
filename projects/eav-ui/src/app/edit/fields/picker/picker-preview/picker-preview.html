@@ -44,7 +44,7 @@
           mat-icon-button
           class="picker-inline-button"
           [disabled]="ui().disabled"
-          tippyTranslate="Fields.Picker.OpenMultiselect"
+          eavTooltipTranslate="Fields.Picker.OpenMultiselect"
           (click)="expandDialog()"
         >
           <mat-icon>post_add</mat-icon>
@@ -82,7 +82,7 @@
       <button
         mat-icon-button
         class="picker-inline-button"
-        tippyTranslate="Fields.Picker.New"
+        eavTooltipTranslate="Fields.Picker.New"
         [disabled]="ui().disabled || !features().create"
         [matMenuTriggerFor]="entityTypesMenu"
       >
@@ -100,7 +100,7 @@
       <button
         mat-icon-button
         class="picker-inline-button"
-        tippyTranslate="Fields.Picker.New"
+        eavTooltipTranslate="Fields.Picker.New"
         [disabled]="ui().disabled || !features().create"
         (click)="openNewEntityDialog(pickerData.state.typesForNew()[0]?.guid)"
       >

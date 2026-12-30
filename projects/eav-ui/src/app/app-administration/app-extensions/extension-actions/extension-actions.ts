@@ -4,7 +4,7 @@ import { Component, signal } from '@angular/core';
 import { MatBadgeModule } from '@angular/material/badge';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { Extension } from '../extension.model';
 
 type GoToUrls = 'edit' | 'download' | 'delete' | 'inspect' | 'info' | 'openSettings' | 'openResources';
@@ -18,7 +18,7 @@ type GoToUrls = 'edit' | 'download' | 'delete' | 'inspect' | 'info' | 'openSetti
     MatIconModule,
     MatButtonModule,
     MatBadgeModule,
-    TippyDirective
+    TooltipDirective
   ],
 })
 export class AppExtensionActions {

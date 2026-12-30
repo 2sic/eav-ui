@@ -12,7 +12,7 @@ import { DialogConfigAppService } from '../app-administration/services/dialog-co
 import { isCtrlEnter, isCtrlS } from '../edit/dialog/main/keyboard-shortcuts';
 import { DialogHeaderComponent } from "../shared/dialog-header/dialog-header";
 import { MousedownStopPropagationDirective } from '../shared/directives/mousedown-stop-propagation.directive';
-import { TippyDirective } from '../shared/directives/tippy.directive';
+import { TooltipDirective } from '../shared/directives/tooltip.directive';
 import { EditForm } from '../shared/models/edit-form.model';
 import { ItemIdHelper } from '../shared/models/item-id-helper';
 import { ExtendedFabSpeedDialImports } from '../shared/modules/extended-fab-speed-dial/extended-fab-speed-dial.imports';
@@ -38,7 +38,7 @@ import { ContentGroupService } from './services/content-group.service';
     MatDialogActions,
     TranslateModule,
     MatDialogModule,
-    TippyDirective,
+    TooltipDirective,
     MousedownStopPropagationDirective,
     ...ExtendedFabSpeedDialImports,
     SaveCloseButtonComponent,

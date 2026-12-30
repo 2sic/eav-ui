@@ -18,7 +18,7 @@
           <span class="log-entry-part log-entry-label">{{ log.label }}</span>
           <span
             class="log-entry-part log-entry-show"
-            tippy="Log to console"
+            eavTooltip="Log to console"
             (click)="logToConsole(log)"
           >
             console
@@ -31,10 +31,10 @@
   </div>
 
   <div class="log-button">
-    <button mat-icon-button tippy="Show Logs Settings" (click)="showLogSettings(true)">
+    <button mat-icon-button eavTooltip="Show Logs Settings" (click)="showLogSettings(true)">
       <mat-icon>settings</mat-icon>
     </button>
-    <button mat-icon-button tippy="Show Logs Output" (click)="showLogSettings(false)">
+    <button mat-icon-button eavTooltip="Show Logs Output" (click)="showLogSettings(false)">
       <mat-icon>contract</mat-icon>
     </button>
   </div>

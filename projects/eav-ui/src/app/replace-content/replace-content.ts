@@ -15,7 +15,7 @@ import { isCtrlEnter } from '../edit/dialog/main/keyboard-shortcuts';
 import { ContentGroupAdd, ParentReference } from '../manage-content-list/models/content-group.model';
 import { ContentGroupService } from '../manage-content-list/services/content-group.service';
 import { DialogHeaderComponent } from "../shared/dialog-header/dialog-header";
-import { TippyDirective } from '../shared/directives/tippy.directive';
+import { TooltipDirective } from '../shared/directives/tooltip.directive';
 import { EditForm } from '../shared/models/edit-form.model';
 import { ItemIdHelper } from '../shared/models/item-id-helper';
 import { SaveCloseButtonFabComponent } from '../shared/modules/save-close-button-fab/save-close-button-fab';
@@ -41,7 +41,7 @@ import { ReplaceOption } from './replace-config.model';
     MatButtonModule,
     MatIconModule,
     MatDialogActions,
-    TippyDirective,
+    TooltipDirective,
     SaveCloseButtonFabComponent,
     DialogHeaderComponent,
 ]

@@ -70,7 +70,7 @@
               class="eav-selection-suffix-button"
               type="button"
               [ngClass]="{ 'active': guidedLabel }"
-              tippy="Pick existing value"
+              eavTooltip="Pick existing value"
               (click)="toggleGuidedLabel(true)"
             >
               <mat-icon class="eav-icon">
@@ -82,7 +82,7 @@
               class="eav-selection-suffix-button"
               type="button"
               [ngClass]="{ 'active': !guidedLabel }"
-              tippy="Manual entry"
+              eavTooltip="Manual entry"
               (click)="toggleGuidedLabel(false)"
               >
                 <mat-icon class="eav-icon">

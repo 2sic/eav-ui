@@ -18,7 +18,7 @@ import { dropdownInsertValue } from '../../../shared/constants/dropdown-insert-v
 import { eavConstants, ScopeOption } from '../../../shared/constants/eav.constants';
 import { DialogHeaderComponent } from "../../../shared/dialog-header/dialog-header";
 import { ClickStopPropagationDirective } from '../../../shared/directives/click-stop-propagation.directive';
-import { TippyDirective } from '../../../shared/directives/tippy.directive';
+import { TooltipDirective } from '../../../shared/directives/tooltip.directive';
 import { SaveCloseButtonFabComponent } from '../../../shared/modules/save-close-button-fab/save-close-button-fab';
 import { computedObj, signalObj } from '../../../shared/signals/signal.utilities';
 import { contentTypeNameError, contentTypeNamePattern } from '../../constants/content-type.patterns';
@@ -41,7 +41,7 @@ import { ContentTypesService } from '../../services/content-types.service';
     MatDialogActions,
     FieldHintComponent,
     ClickStopPropagationDirective,
-    TippyDirective,
+    TooltipDirective,
     SaveCloseButtonFabComponent,
     DialogHeaderComponent
 ]

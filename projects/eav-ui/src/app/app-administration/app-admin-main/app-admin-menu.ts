@@ -5,9 +5,9 @@ import { GoToCopilot } from '../copilot/go-to-copilot';
 import { GoToRecycleBin } from '../recycle-bin/go-to-recycle-bin';
 
 export const AppAdminMenu: NavItem[] = [
-  { name: 'App Info', path: 'home', icon: 'info', tippy: 'App Info' },
+  { name: 'App Info', path: 'home', icon: 'info', eavTooltip: 'App Info' },
   {
-    name: 'Data', path: `data/${eavConstants.scopes.default.value}`, icon: 'menu', tippy: 'Data / Content',
+    name: 'Data', path: `data/${eavConstants.scopes.default.value}`, icon: 'menu', eavTooltip: 'Data / Content',
     child: [
       GoToCopilot.routeDefinition('data'),
       GoToDevRest.routeDataDefinition,
@@ -18,7 +18,7 @@ export const AppAdminMenu: NavItem[] = [
     name: 'Queries',
     path: 'queries',
     icon: 'filter_list',
-    tippy: 'Queries / Visual Query Designer',
+    eavTooltip: 'Queries / Visual Query Designer',
     child: [
       GoToDevRest.routeQueryDefinition,
     ]
@@ -27,7 +27,7 @@ export const AppAdminMenu: NavItem[] = [
     name: 'Views',
     path: 'views',
     icon: 'layers',
-    tippy: 'Views / Templates',
+    eavTooltip: 'Views / Templates',
     child: [
       GoToCopilot.routeDefinition('views'),
     ]
@@ -36,15 +36,15 @@ export const AppAdminMenu: NavItem[] = [
     name: 'App Extensions',
     path: 'extensions',
     icon: 'extension',
-    tippy: 'App Extensions',
+    eavTooltip: 'App Extensions',
   },
   {
-    name: 'Web API', path: 'web-api', icon: 'offline_bolt', tippy: 'WebApi',
+    name: 'Web API', path: 'web-api', icon: 'offline_bolt', eavTooltip: 'WebApi',
     child: [
       GoToCopilot.routeDefinition('webApi'),
       {
         ...GoToDevRest.routeWebApiDefinition,
-        tippy: 'Rest-Api Queries'
+        eavTooltip: 'Rest-Api Queries'
       },
     ]
   },
@@ -52,43 +52,43 @@ export const AppAdminMenu: NavItem[] = [
     name: 'App',
     path: 'app',
     icon: 'settings_applications',
-    tippy: 'App Settings',
+    eavTooltip: 'App Settings',
   },
   {
     name: 'Import/Export',
     path: 'import-export',
     icon: 'cloud_sync',
-    tippy: 'Import Export',
+    eavTooltip: 'Import Export',
     child: [
       {
         name: 'Export App',
         path: 'export-app',
         icon: 'deployed_code_update',
-        tippy: 'Export this entire App'
+        eavTooltip: 'Export this entire App'
       },
       {
         name: 'Data Bundles (beta)',
         path: 'data-bundles',
         icon: 'dataset',
-        tippy: 'Data Bundles'
+        eavTooltip: 'Data Bundles'
       },
       {
         name: 'Export Parts',
         path: 'export-parts',
         icon: 'cloud_download',
-        tippy: 'Export parts of this App'
+        eavTooltip: 'Export parts of this App'
       },
       {
         name: 'Import Parts',
         path: 'import-parts',
         icon: 'cloud_upload',
-        tippy: 'Import parts of this App'
+        eavTooltip: 'Import parts of this App'
       },
       {
         name: 'App-State Git Sync',
         path: 'app-state',
         icon: 'sync',
-        tippy: 'App-State Versioning'
+        eavTooltip: 'App-State Versioning'
       },
     ]
   },

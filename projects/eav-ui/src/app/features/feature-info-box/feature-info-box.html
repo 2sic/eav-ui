@@ -1,5 +1,5 @@
 @if (show()) {
-  <div class="feature-text-info" (click)="openDialog()" [tippy]="'Features.Tooltip' | translate: feature()">
+  <div class="feature-text-info" (click)="openDialog()" [eavTooltip]="'Features.Tooltip' | translate: feature()">
     <!-- Icon column -->
     <mat-icon class="icon icon-{{icon()}}">{{ icon() }}</mat-icon>
     <!-- Text column -->
