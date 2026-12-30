@@ -55,11 +55,12 @@ export class TooltipDirective implements OnChanges, OnDestroy {
   readonly #environment = inject(EnvironmentInjector);
   readonly #app = inject(ApplicationRef);
   #content?: ComponentRef<TooltipContent>;
+  #closing?: ComponentRef<TooltipContent>;
   #timer?: ReturnType<typeof setTimeout>;
 
   ngOnChanges(): void {
     if (this.#content) {
-      this.hide();
+      this.hide(false);
       this.#open();
     } else if (this.#timer != null) {
       this.hide();
@@ -91,6 +92,7 @@ export class TooltipDirective implements OnChanges, OnDestroy {
       return;
 
     // Create only visible tooltips. Mount outside scrolling grids and dialog overflow.
+    this.#removeClosing();
     const ref = this.#content = createComponent(TooltipContent, { environmentInjector: this.#environment });
     if (value instanceof TemplateRef) 
       ref.instance.template = value;
@@ -125,7 +127,7 @@ export class TooltipDirective implements OnChanges, OnDestroy {
     panel.show();
   }
 
-  hide(): void {
+  hide(animate = true): void {
     clearTimeout(this.#timer);
     this.#timer = undefined;
     
@@ -140,12 +142,31 @@ export class TooltipDirective implements OnChanges, OnDestroy {
     else 
       this.#host.removeAttribute('aria-describedby');
     
-    this.#content.location.nativeElement.remove();
-    this.#content.destroy();
+    const ref = this.#closing = this.#content;
     this.#content = undefined;
+
+    const element: HTMLElement = ref.instance.panel().floatUiViewRef.nativeElement;
+    if (animate)
+      element.classList.add('closing');
+
+    const transitions = animate ? element.getAnimations?.() : undefined;
+    if (!transitions?.length)
+      return this.#removeClosing();
+
+    Promise.allSettled(transitions.map(animation => animation.finished)).then(() => {
+      if (this.#closing === ref)
+        this.#removeClosing();
+    });
+  }
+
+  #removeClosing(): void {
+    this.#closing?.location.nativeElement.remove();
+    this.#closing?.destroy();
+    this.#closing = undefined;
   }
 
   ngOnDestroy(): void {
-    this.hide();
+    this.hide(false);
+    this.#removeClosing();
   }
 }

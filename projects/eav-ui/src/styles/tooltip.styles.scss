@@ -1,3 +1,17 @@
+@keyframes eav-tooltip-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes eav-tooltip-out {
+  to {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
 .float-ui-container.eav-tooltip {
   z-index: 9999;
   pointer-events: none;
@@ -13,6 +27,26 @@
   padding: 6px 8px;
   white-space: pre-line;
   word-break: break-all;
+
+  // Wait for Floating UI to position the panel before revealing it.
+  &:not([data-float-ui-placement]) {
+    visibility: hidden;
+  }
+
+  &[data-float-ui-placement="top"] { transform-origin: bottom; }
+  &[data-float-ui-placement="bottom"] { transform-origin: top; }
+  &[data-float-ui-placement="left"] { transform-origin: right; }
+  &[data-float-ui-placement="right"] { transform-origin: left; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &[data-float-ui-placement] {
+      animation: eav-tooltip-in 100ms ease-out;
+
+      &.closing {
+        animation: eav-tooltip-out 50ms ease-in forwards;
+      }
+    }
+  }
 
   @media (max-width: 600px) {
     font-size: 14px;
