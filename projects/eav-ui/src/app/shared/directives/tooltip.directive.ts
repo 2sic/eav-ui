@@ -68,33 +68,33 @@ export class TooltipDirective implements OnChanges, OnDestroy {
   }
 
   show(): void {
-    if (this.#content || this.#timer != null || this.eavTooltipDisabled())
+    if (this.#content || this.#timer != null || this.eavTooltipDisabled()) 
       return;
-
+    
     const delay = Number(this.eavTooltipShowDelay());
-
-    if (delay > 0)
+    
+    if (delay > 0) 
       this.#timer = setTimeout(() => this.#open(), delay);
-    else
+    else 
       this.#open();
   }
 
   #open(): void {
     this.#timer = undefined;
-    if (this.eavTooltipDisabled() || !this.#host.isConnected)
+    if (this.eavTooltipDisabled() || !this.#host.isConnected) 
       return;
-
+    
     const key = this.eavTooltipTranslate();
     const value = key ? this.#translate?.instant(key, this.eavTooltipData() ?? {}) ?? key : this.eavTooltip();
-
-    if (!value)
+    
+    if (!value) 
       return;
 
     // Create only visible tooltips. Mount outside scrolling grids and dialog overflow.
     const ref = this.#content = createComponent(TooltipContent, { environmentInjector: this.#environment });
-    if (value instanceof TemplateRef)
+    if (value instanceof TemplateRef) 
       ref.instance.template = value;
-    else
+    else 
       ref.instance.text = String(value);
 
     ref.instance.html = !!this.eavTooltipAllowHtml();
@@ -128,18 +128,18 @@ export class TooltipDirective implements OnChanges, OnDestroy {
   hide(): void {
     clearTimeout(this.#timer);
     this.#timer = undefined;
-
-    if (!this.#content)
+    
+    if (!this.#content) 
       return;
-
+    
     const id = this.#content.instance.panel().id;
     const remaining = this.#host.getAttribute('aria-describedby')?.split(/\s+/).filter(token => token !== id);
-
+    
     if (remaining?.length)
       this.#host.setAttribute('aria-describedby', remaining.join(' '));
-    else
+    else 
       this.#host.removeAttribute('aria-describedby');
-
+    
     this.#content.location.nativeElement.remove();
     this.#content.destroy();
     this.#content = undefined;
