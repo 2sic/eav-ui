@@ -20,6 +20,7 @@
       [placeholder]="getPlaceholder()"
       [disabled]="ui().disabled || !settings().enableAddExisting"
       [eavTooltip]="tooltip()"
+      [eavTooltipAllowHtml]="selectedItem()?.tooltipIsHtml"
       [eavTooltipArrow]="true"
       (focus)="pickerData.source.fetchItems()"
       (blur)="markAsTouched()"

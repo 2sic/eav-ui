@@ -263,6 +263,7 @@ function createPickerItemFromItem(original: PickerItem, label: string) {
     value: original.value,
     label,
     tooltip: original.tooltip || `${label} (${original.value})`,
+    tooltipIsHtml: !!original.tooltip,
     info: original.info || null,
     link: original.link || null,
     noEdit: original.noEdit === true,

@@ -1,3 +1,4 @@
+import escape from 'lodash-es/escape';
 import { EntityLight } from '../../../../../../../edit-types/src/EntityLight';
 import { classLog } from '../../../../../../../shared/logging';
 import { FeatureNames } from '../../../../features/feature-names';
@@ -147,7 +148,8 @@ export class DataSourceMasksHelper {
         previewValue = previewValue.replace("[App:Path]", appUrl);
       }
 
-      tooltip = tooltip.replace(search, valueItem);
+      // Keep the editor's formatting, but insert field values as literal text.
+      tooltip = tooltip.replace(search, () => escape(String(valueItem)));
       info = info.replace(search, valueItem);
       link = link.replace(search, valueItem);
       label = label.replace(search, valueItem);
@@ -169,7 +171,7 @@ export class DataSourceMasksHelper {
     const settings = this.settings;
     const l = this.log.fnIf('buildMasks', { settings });
     // Figure out the masks
-    const tooltip = !!settings.ItemTooltip ? this.#helpers.stripHtml(settings.ItemTooltip) : '';
+    const tooltip = settings.ItemTooltip ?? '';
     const info = !!settings.ItemInformation ? this.#helpers.stripHtml(settings.ItemInformation) : '';
     const link = settings.ItemLink ?? '';
     const label = settings.Label ?? '';

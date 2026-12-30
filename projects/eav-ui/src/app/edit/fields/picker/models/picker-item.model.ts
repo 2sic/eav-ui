@@ -50,6 +50,9 @@ export interface PickerItem {
    */
   tooltip?: string;
 
+  /** Selected items can also have a generated plain-text tooltip. */
+  tooltipIsHtml?: boolean;
+
   /**
    * The data that is seen on click on information icon on item in the dropdown.
    * This property does not come from the server, but must be added by code from the settings.

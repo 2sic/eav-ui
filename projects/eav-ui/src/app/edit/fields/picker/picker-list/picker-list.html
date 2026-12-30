@@ -25,7 +25,7 @@
               drag_handle
             </mat-icon>
           }
-          <span class="item-title__text" [eavTooltip]="item.tooltip">
+          <span class="item-title__text" [eavTooltip]="item.tooltip" [eavTooltipAllowHtml]="item.tooltipIsHtml">
             {{ item.label }}
           </span>
         </div>
